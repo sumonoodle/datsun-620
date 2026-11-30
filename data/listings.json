@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "listings": [
+    {
+      "id": "bringatrailer:1978-datsun-620-5",
+      "source": "bringatrailer",
+      "source_listing_id": "1978-datsun-620-5",
+      "url": "https://bringatrailer.com/listing/1978-datsun-620-5/",
+      "title": "KA24DE-Powered 1978 Datsun 620 King Cab Pickup 5-Speed",
+      "title_translated": null,
+      "description_snippet": "This 1978 Datsun 620 King Cab pickup was sold new by San Leandro Datsun in California, and was modified under previous ownership with a 2.4-liter KA24DE inline-four and a five-speed manual transmission. Finished in white with BRE-style graphics over black vinyl bucket seats, the truck has also been fitted with adjustable front control arms,…",
+      "year": 1978,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": true,
+        "matched_terms": [
+          "king cab"
+        ],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 8000.0,
+        "currency": "USD",
+        "gbp": 6096.63,
+        "fx_rate": 1.3122,
+        "fx_date": "2026-11-27"
+      },
+      "images": [
+        "https://bringatrailer.com/wp-content/uploads/2026/11/IMG_5681-scaled-copy-2026-11-12-krg-aa6820cf03ff4ab18317b55093b67fca.jpg?w=470&h=318&crop=1"
+      ],
+      "status": "sold",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "status": "sold",
+          "price": {
+            "amount": 8000.0,
+            "currency": "USD",
+            "gbp": 6096.63,
+            "fx_rate": 1.3122,
+            "fx_date": "2026-11-27"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "bringatrailer:1973-datsun-620",
+        "reasons": [
+          "title similarity 0.89",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "trovit:10131l1XPx1s1v",
       "source": "trovit",
@@ -30,7 +84,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-07",
@@ -399,7 +453,7 @@
       "images": [],
       "status": "sold",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-10-01",
@@ -736,7 +790,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-10",
@@ -785,7 +839,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-10",
@@ -834,7 +888,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-10",
@@ -883,7 +937,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-10",
@@ -932,7 +986,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-10",
@@ -1199,9 +1253,9 @@
       "images": [
         "https://www.goo-net-exchange.com/common/assets/img/common/other/trusted_deaer_list.png"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-07",
@@ -1247,6 +1301,17 @@
         {
           "date": "2026-11-28",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "active",
+          "price": {
+            "amount": 2710000.0,
+            "currency": "JPY",
+            "gbp": 12945.45,
+            "fx_rate": 209.34,
+            "fx_date": "2026-11-27"
+          }
         }
       ],
       "relist": {
@@ -2357,7 +2422,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-08-03",
@@ -2718,7 +2783,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-07-17",
@@ -2967,7 +3032,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-07-17",
@@ -3016,7 +3081,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-07-17",

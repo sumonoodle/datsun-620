@@ -1,31 +1,23 @@
 {
-  "date": "2026-11-29",
-  "new": [
-    "ebay:128222490363",
-    "kleinanzeigen:3585160073"
-  ],
+  "date": "2026-11-30",
+  "new": [],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:C151l1vU1G1R1J",
+      "id": "trovit:cV1HTx1s1ev",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "trovit:12y1l1a1P1C1l1r",
+      "id": "trovit:spjT13-1e1v",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "ebay:800927691057",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "ebay:128222490363",
-      "prior_id": "ebay:128203535453",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    }
-  ]
+  "possible_relists": []
 }

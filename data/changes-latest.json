@@ -1,7 +1,24 @@
 {
-  "date": "2026-11-29",
-  "new": [],
+  "date": "2026-11-30",
+  "new": [
+    "bringatrailer:1978-datsun-620-5"
+  ],
   "price_changed": [],
-  "status_changed": [],
-  "possible_relists": []
+  "status_changed": [
+    {
+      "id": "goonet_exchange:700040377430260602001",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    }
+  ],
+  "possible_relists": [
+    {
+      "id": "bringatrailer:1978-datsun-620-5",
+      "prior_id": "bringatrailer:1973-datsun-620",
+      "reasons": [
+        "title similarity 0.89",
+        "same country (US)"
+      ]
+    }
+  ]
 }

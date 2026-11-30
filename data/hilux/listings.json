@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "listings": [
     {
       "id": "kleinanzeigen:3585160073",
@@ -36,7 +36,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-29",
@@ -91,7 +91,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-29",
@@ -173,7 +173,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "kleinanzeigen:3583925177",
@@ -210,7 +210,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-28",
@@ -268,7 +268,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-28",
@@ -321,7 +321,7 @@
       "images": [
         "https://img-us-2.trovit.com/spjT13-1e1v/spjT13-1e1v.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "history": [
@@ -335,6 +335,10 @@
             "fx_rate": 1.3104,
             "fx_date": "2026-11-26"
           }
+        },
+        {
+          "date": "2026-11-30",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -345,8 +349,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:1W1A1Nz151x1F1o",
@@ -446,7 +449,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-25",
@@ -568,7 +571,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-24",
@@ -650,7 +653,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:kF1op1Xwd1n",
@@ -1063,7 +1066,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/EvgAAeSw9LZq-8kS/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-27",
       "history": [
@@ -1077,14 +1080,17 @@
             "fx_rate": 1.3227,
             "fx_date": "2026-11-13"
           }
+        },
+        {
+          "date": "2026-11-30",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:911H1lLVGR",
@@ -1310,7 +1316,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-14",
@@ -1728,7 +1734,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-09",
@@ -1797,7 +1803,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-09",
@@ -2467,9 +2473,9 @@
       "images": [
         "https://img-us-2.trovit.com/cV1HTx1s1ev/cV1HTx1s1ev.1_10.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-11-02",
@@ -2500,6 +2506,17 @@
         {
           "date": "2026-11-26",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 16873.19,
+            "fx_rate": 1.3122,
+            "fx_date": "2026-11-27"
+          }
         }
       ],
       "relist": {
@@ -2584,7 +2601,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:147659153640",
@@ -3288,7 +3306,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-10-25",
@@ -4588,7 +4606,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-10-11",
@@ -6282,7 +6300,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-26",
@@ -6691,7 +6709,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-26",
@@ -7166,7 +7184,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-26",
@@ -7342,7 +7360,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "history": [
         {
           "date": "2026-09-26",
