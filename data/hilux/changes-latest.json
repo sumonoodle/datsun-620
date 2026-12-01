@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "new": [],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:cV1HTx1s1ev",
+      "id": "trovit:1H1I5121xm1U1V",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "trovit:spjT13-1e1v",
+      "id": "trovit:YBdVY1z1e1W",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "ebay:800927691057",
+      "id": "ebay:128212961741",
       "old_status": "active",
       "new_status": "withdrawn"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "listings": [
     {
       "id": "kleinanzeigen:3585160073",
@@ -36,7 +36,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-29",
@@ -91,7 +91,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-29",
@@ -148,7 +148,7 @@
       "images": [
         "https://img-us-2.trovit.com/YBdVY1z1e1W/YBdVY1z1e1W.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "history": [
@@ -162,6 +162,10 @@
             "fx_rate": 1.3122,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-01",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -172,8 +176,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "kleinanzeigen:3583925177",
@@ -210,7 +213,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-28",
@@ -268,7 +271,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-28",
@@ -449,7 +452,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-25",
@@ -571,7 +574,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-24",
@@ -628,7 +631,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/1~QAAeSwykppsFuL/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
       "history": [
@@ -642,6 +645,10 @@
             "fx_rate": 1.3074,
             "fx_date": "2026-11-23"
           }
+        },
+        {
+          "date": "2026-12-01",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -652,8 +659,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:kF1op1Xwd1n",
@@ -1316,7 +1322,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-14",
@@ -1734,7 +1740,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-09",
@@ -1803,7 +1809,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-11-09",
@@ -2527,7 +2533,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:C151l1vU1G1R1J",
@@ -2602,7 +2609,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:147659153640",
@@ -3306,7 +3313,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-10-25",
@@ -4606,7 +4613,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-10-11",
@@ -5743,11 +5750,11 @@
         "fx_date": "2026-09-28"
       },
       "images": [
-        "https://img-us-2.trovit.com/1H1I5121xm1U1V/1H1I5121xm1U1V.1_10.jpg"
+        "https://img-us-2.trovit.com/1H1I5121xm1U1V/1H1I5121xm1U1V.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-09-29",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-09-29",
@@ -5778,6 +5785,17 @@
         {
           "date": "2026-11-20",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 16958.49,
+            "fx_rate": 1.3056,
+            "fx_date": "2026-12-01"
+          }
         }
       ],
       "relist": {
@@ -6300,7 +6318,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-09-26",
@@ -6709,7 +6727,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-09-26",
@@ -7184,7 +7202,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-09-26",
@@ -7360,7 +7378,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "history": [
         {
           "date": "2026-09-26",
