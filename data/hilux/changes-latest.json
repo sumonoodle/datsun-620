@@ -1,23 +1,39 @@
 {
-  "date": "2026-12-01",
-  "new": [],
+  "date": "2026-12-02",
+  "new": [
+    "ebay:257881678694",
+    "bringatrailer:1983-toyota-pickup-54"
+  ],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:1H1I5121xm1U1V",
+      "id": "trovit:eg1Wr61q1f16",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "trovit:YBdVY1z1e1W",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "ebay:128212961741",
+      "id": "trovit:C151l1vU1G1R1J",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": []
+  "possible_relists": [
+    {
+      "id": "ebay:257881678694",
+      "prior_id": "ebay:257858229925",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "bringatrailer:1983-toyota-pickup-54",
+      "prior_id": "bringatrailer:1982-toyota-pickup-58",
+      "reasons": [
+        "title similarity 0.97",
+        "same country (US)"
+      ]
+    }
+  ]
 }

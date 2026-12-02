@@ -1,6 +1,123 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "listings": [
+    {
+      "id": "ebay:257881678694",
+      "source": "ebay",
+      "source_listing_id": "257881678694",
+      "url": "https://www.ebay.com/itm/257881678694?_skw=1980+toyota+pickup&hash=item3c0af22366:g:BOQAAeSwIvJqfAz8",
+      "title": "1980 Toyota SR5 4x4 Pick Up",
+      "title_translated": null,
+      "description_snippet": null,
+      "year": 1980,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 74950.0,
+        "currency": "USD",
+        "gbp": 57569.71,
+        "fx_rate": 1.3019,
+        "fx_date": "2026-12-02"
+      },
+      "images": [
+        "https://i.ebayimg.com/images/g/BOQAAeSwIvJqfAz8/s-l225.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "active",
+          "price": {
+            "amount": 74950.0,
+            "currency": "USD",
+            "gbp": 57569.71,
+            "fx_rate": 1.3019,
+            "fx_date": "2026-12-02"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "ebay:257858229925",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "bringatrailer:1983-toyota-pickup-54",
+      "source": "bringatrailer",
+      "source_listing_id": "1983-toyota-pickup-54",
+      "url": "https://bringatrailer.com/listing/1983-toyota-pickup-54/",
+      "title": "1983 Toyota Pickup Deluxe 4×4 5-Speed",
+      "title_translated": null,
+      "description_snippet": "This 1983 Toyota Pickup Deluxe 4x4 is said to have been used as a farm truck by its previous owner, who kept it for two decades until the selling dealer acquired it in 2026. Work since has included overhauling the brake system and replacing the clutch cylinders, axle seals, and driver’s side rear wheel bearing as well as the spark plugs,…",
+      "year": 1983,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 7300.0,
+        "currency": "USD",
+        "gbp": 5607.19,
+        "fx_rate": 1.3019,
+        "fx_date": "2026-12-02"
+      },
+      "images": [
+        "https://bringatrailer.com/wp-content/uploads/2026/11/P1118639-scaled-copy-2026-11-25-y9p-b1105b5151919ea97abf52f1f9270d5d.jpg?w=470&h=318&crop=1"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "active",
+          "price": {
+            "amount": 7300.0,
+            "currency": "USD",
+            "gbp": 5607.19,
+            "fx_rate": 1.3019,
+            "fx_date": "2026-12-02"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "bringatrailer:1982-toyota-pickup-58",
+        "reasons": [
+          "title similarity 0.97",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "kleinanzeigen:3585160073",
       "source": "kleinanzeigen",
@@ -36,7 +153,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-29",
@@ -91,7 +208,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-29",
@@ -234,7 +351,8 @@
           "title similarity 0.88",
           "same country (DE)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:800974448855",
@@ -271,7 +389,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-28",
@@ -474,7 +592,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:ptFR1b1Nb1d",
@@ -574,7 +693,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-24",
@@ -1322,7 +1441,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-14",
@@ -1740,7 +1859,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-09",
@@ -1809,7 +1928,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-09",
@@ -2534,7 +2653,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:C151l1vU1G1R1J",
@@ -2569,7 +2688,7 @@
       "images": [
         "https://img-us-2.trovit.com/C151l1vU1G1R1J/C151l1vU1G1R1J.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-29",
       "history": [
@@ -2598,6 +2717,10 @@
             "fx_rate": 1.3122,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-02",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -2608,8 +2731,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:147659153640",
@@ -3331,7 +3453,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:147649787999",
@@ -3631,11 +3754,11 @@
         "fx_date": "2026-10-20"
       },
       "images": [
-        "https://img-us-2.trovit.com/eg1Wr61q1f16/eg1Wr61q1f16.1_10.jpg"
+        "https://img-us-2.trovit.com/eg1Wr61q1f16/eg1Wr61q1f16.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-10-21",
@@ -3651,6 +3774,17 @@
         {
           "date": "2026-10-24",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17006.68,
+            "fx_rate": 1.3019,
+            "fx_date": "2026-12-02"
+          }
         }
       ],
       "relist": {
@@ -4613,7 +4747,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-10-11",
@@ -5802,7 +5936,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "bringatrailer:1980-toyota-pickup-18",
@@ -6318,7 +6453,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-26",
@@ -6727,7 +6862,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-26",
@@ -7202,7 +7337,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-26",
@@ -7396,7 +7531,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     }
   ]
 }

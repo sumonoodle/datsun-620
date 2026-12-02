@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "listings": [
     {
       "id": "bringatrailer:1978-datsun-620-5",
@@ -32,7 +32,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-30",
@@ -84,7 +84,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-11-07",
@@ -453,7 +453,7 @@
       "images": [],
       "status": "sold",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-10-01",
@@ -790,7 +790,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-10",
@@ -839,7 +839,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-10",
@@ -888,7 +888,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-10",
@@ -937,7 +937,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-10",
@@ -986,7 +986,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-10",
@@ -1255,7 +1255,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-09-07",
@@ -1318,8 +1318,7 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 1
+      }
     },
     {
       "id": "trovit:1V1W1m1Qa8jt",
@@ -2423,7 +2422,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-08-03",
@@ -2784,7 +2783,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "history": [
         {
           "date": "2026-07-17",
@@ -3052,7 +3051,7 @@
         "prior_id": null,
         "reasons": []
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "barnfinds:compact-work-truck-1977-datsun-620",
@@ -3102,7 +3101,7 @@
         "prior_id": null,
         "reasons": []
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "bringatrailer:1978-datsun-620-3",
