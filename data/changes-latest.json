@@ -1,7 +1,148 @@
 {
-  "date": "2026-12-02",
-  "new": [],
+  "date": "2026-12-04",
+  "new": [
+    "classiccars:CC-2131543",
+    "classiccars:CC-2001191",
+    "classiccars:CC-1975745",
+    "classiccars:CC-2130750",
+    "classiccars:CC-2133849",
+    "classiccars:CC-2133808",
+    "classiccars:CC-2131495",
+    "classiccars:CC-2123261",
+    "classiccars:CC-1869635",
+    "classiccars:CC-2117962",
+    "classiccars:CC-2013433",
+    "classiccars:CC-2121022",
+    "classiccars:CC-2124971",
+    "classiccars:CC-2124735",
+    "classiccars:CC-2124711"
+  ],
   "price_changed": [],
-  "status_changed": [],
-  "possible_relists": []
+  "status_changed": [
+    {
+      "id": "barnfinds:dealer-modified-1979-datsun-620-4x4-pickup",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "barnfinds:compact-work-truck-1977-datsun-620",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    }
+  ],
+  "possible_relists": [
+    {
+      "id": "classiccars:CC-2131543",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.77",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2001191",
+      "prior_id": "classiccars:CC-2079740",
+      "reasons": [
+        "title similarity 0.80",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-1975745",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.75",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2130750",
+      "prior_id": "classiccars:CC-2079740",
+      "reasons": [
+        "title similarity 0.88",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2133849",
+      "prior_id": "classiccars:CC-2079740",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2131495",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2123261",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-1869635",
+      "prior_id": "classiccars:CC-1995643",
+      "reasons": [
+        "title similarity 0.90",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2117962",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2013433",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2121022",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.77",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2124971",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.75",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2124735",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.90",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2124711",
+      "prior_id": "classiccars:CC-2104154",
+      "reasons": [
+        "title similarity 0.84",
+        "same country (US)"
+      ]
+    }
+  ]
 }

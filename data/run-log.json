@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "started_at": "2026-12-02T21:38:13+00:00",
+  "date": "2026-12-04",
+  "started_at": "2026-12-04T01:05:41+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -8,7 +8,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "bringatrailer",
@@ -23,7 +23,7 @@
       "ok": false,
       "records": 0,
       "note": "no JSON API and no embedded state found (needs JS rendering?)",
-      "consecutive_failures": 143,
+      "consecutive_failures": 144,
       "consecutive_zero_runs": 0,
       "expected_blocked": true
     },
@@ -32,7 +32,7 @@
       "ok": false,
       "records": 0,
       "note": "HTTP 403 (bot protection / blocked)",
-      "consecutive_failures": 143,
+      "consecutive_failures": 144,
       "consecutive_zero_runs": 0,
       "expected_blocked": true
     },
@@ -50,7 +50,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 21
+      "consecutive_zero_runs": 22
     },
     {
       "source": "yahoo_auctions",
@@ -58,14 +58,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 40
+      "consecutive_zero_runs": 41
     },
     {
       "source": "kaidee",
       "ok": false,
       "records": 0,
       "note": "all Kaidee queries failed (datsun: __NEXT_DATA__ missing (page layout changed or blocked?))",
-      "consecutive_failures": 72,
+      "consecutive_failures": 73,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -80,7 +80,7 @@
     {
       "source": "classiccars",
       "ok": true,
-      "records": 1,
+      "records": 15,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -91,7 +91,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "barnfinds",
@@ -99,14 +99,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 2
+      "consecutive_zero_runs": 3
     },
     {
       "source": "flex",
       "ok": false,
       "records": 0,
       "note": "zero stock cards parsed (page layout changed or blocked?)",
-      "consecutive_failures": 29,
+      "consecutive_failures": 30,
       "consecutive_zero_runs": 45,
       "expected_blocked": false
     },
@@ -124,7 +124,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
+      "consecutive_zero_runs": 74
     },
     {
       "source": "pistonheads",
@@ -132,7 +132,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "ratsun",
@@ -147,7 +147,7 @@
       "ok": false,
       "records": 0,
       "note": "all Retro Rides boards failed (cars-sale-1985-older: zero threads parsed (board layout changed or blocked?))",
-      "consecutive_failures": 25,
+      "consecutive_failures": 26,
       "consecutive_zero_runs": 6,
       "expected_blocked": false
     },
@@ -165,16 +165,16 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     }
   ],
   "totals": {
-    "active": 12,
+    "active": 25,
     "by_country": {
-      "US": 4,
+      "US": 17,
       "TH": 5,
       "JP": 3
     },
-    "median_gbp": 3363.61
+    "median_gbp": 14884.28
   }
 }
