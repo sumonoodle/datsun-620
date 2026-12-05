@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "listings": [
+    {
+      "id": "classiccars:CC-2134430",
+      "source": "classiccars",
+      "source_listing_id": "CC-2134430",
+      "url": "https://classiccars.com/listings/view/2134430/1976-datsun-620-for-sale-in-cadillac-michigan-49601",
+      "title": "1976 Datsun 620",
+      "title_translated": null,
+      "description_snippet": "Datsun 620 Pickup - Original &amp; Dependable This classic pickup features the factory 8-foot bed and it",
+      "year": 1976,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 6795.0,
+        "currency": "USD",
+        "gbp": 5247.51,
+        "fx_rate": 1.2949,
+        "fx_date": "2026-12-04"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/4430/62552683-1976-datsun-620-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "status": "active",
+          "price": {
+            "amount": 6795.0,
+            "currency": "USD",
+            "gbp": 5247.51,
+            "fx_rate": 1.2949,
+            "fx_date": "2026-12-04"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2104154",
+        "reasons": [
+          "title similarity 0.93",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "classiccars:CC-2133849",
       "source": "classiccars",
@@ -51,7 +103,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2133808",
@@ -100,7 +153,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2131543",
@@ -152,7 +206,8 @@
           "title similarity 0.77",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2131495",
@@ -204,7 +259,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2130750",
@@ -257,7 +313,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2124971",
@@ -309,7 +366,8 @@
           "title similarity 0.75",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2124735",
@@ -361,7 +419,8 @@
           "title similarity 0.90",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2124711",
@@ -413,7 +472,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2123261",
@@ -465,7 +525,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2121022",
@@ -517,7 +578,8 @@
           "title similarity 0.77",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2117962",
@@ -569,7 +631,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2013433",
@@ -621,7 +684,8 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2001191",
@@ -673,7 +737,8 @@
           "title similarity 0.80",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-1975745",
@@ -725,7 +790,8 @@
           "title similarity 0.75",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-1869635",
@@ -777,7 +843,8 @@
           "title similarity 0.90",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "bringatrailer:1978-datsun-620-5",
@@ -810,7 +877,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-30",
@@ -862,7 +929,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-07",
@@ -1231,7 +1298,7 @@
       "images": [],
       "status": "sold",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-10-01",
@@ -1568,7 +1635,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-10",
@@ -1617,7 +1684,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-10",
@@ -1666,7 +1733,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-10",
@@ -1715,7 +1782,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-10",
@@ -1786,7 +1853,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "kuruma_ex:ccAU7315534408",
@@ -2034,7 +2101,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-07",
@@ -3201,7 +3268,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-08-03",
@@ -3562,7 +3629,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-07-17",

@@ -1,6 +1,123 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "listings": [
+    {
+      "id": "trovit:G1E1X1A1S1r1n1K",
+      "source": "trovit",
+      "source_listing_id": "G1E1X1A1S1r1n1K",
+      "url": "https://rd.clk.thribee.com/id.G1E1X1A1S1r1n1K/origin.1/section.1/section_type.1/country.us/vertical.cars/iuid.1165850trovit-web-886668966-95n486b13c1c87abdf/tracking.%7B%7D/what_d.toyota%20hilux/page.1/cookieid.10202116b13c1c87a8e23.31611681/pos.3/timestamp.1796456904/sign.ddeG1aHHB9fYP1R4t%2B%2FC1w%3D%3D/",
+      "title": "1980 Toyota Hilux",
+      "title_translated": null,
+      "description_snippet": "This Toyota pickup is in mint condition.",
+      "year": 1980,
+      "country": "US",
+      "region": "33149, Miami-Dade County, FL",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 22141.0,
+        "currency": "USD",
+        "gbp": 17098.62,
+        "fx_rate": 1.2949,
+        "fx_date": "2026-12-04"
+      },
+      "images": [
+        "https://img-us-2.trovit.com/G1E1X1A1S1r1n1K/G1E1X1A1S1r1n1K.1_10.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17098.62,
+            "fx_rate": 1.2949,
+            "fx_date": "2026-12-04"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "trovit:YBdVY1z1e1W",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "bringatrailer:1982-toyota-pickup-63",
+      "source": "bringatrailer",
+      "source_listing_id": "1982-toyota-pickup-63",
+      "url": "https://bringatrailer.com/listing/1982-toyota-pickup-63/",
+      "title": "1982 Toyota Pickup SR5 4×4 5-Speed",
+      "title_translated": null,
+      "description_snippet": "This 1982 Toyota Pickup SR5 4×4 is said to have remained registered to the original owner through 2013 and was purchased on BaT in January 2021 by the seller, who sold it to their friend in November 2024. Finished in white with tri-color decals over brown cloth and vinyl, the truck is powered by a 2.4-liter 22R inline-four linked to a replacement…",
+      "year": 1982,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 10000.0,
+        "currency": "USD",
+        "gbp": 7722.6,
+        "fx_rate": 1.2949,
+        "fx_date": "2026-12-04"
+      },
+      "images": [
+        "https://bringatrailer.com/wp-content/uploads/2026/11/1982_toyota_pickup_1982_toyota_pickup_efda15a1-778d-41c9-bc84-8820ec264fc5-cxopg6-fcac0d4b86399d6cee84ca4061f6d8d0-15162be16ae4fbf8cea869a2091741ff-scaled-13c367f0980cb6ef58cf8c266f2af710.jpg?w=470&h=318&crop=1"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "status": "active",
+          "price": {
+            "amount": 10000.0,
+            "currency": "USD",
+            "gbp": 7722.6,
+            "fx_rate": 1.2949,
+            "fx_date": "2026-12-04"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "bringatrailer:1982-toyota-pickup-62",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "trovit:1Sa1xHRRK1R",
       "source": "trovit",
@@ -36,7 +153,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-04",
@@ -91,7 +208,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-04",
@@ -149,7 +266,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-04",
@@ -208,7 +325,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-04",
@@ -266,7 +383,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-04",
@@ -324,7 +441,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-02",
@@ -372,18 +489,18 @@
         "target_reasons": []
       },
       "price": {
-        "amount": 7300.0,
+        "amount": 8000.0,
         "currency": "USD",
-        "gbp": 5607.19,
-        "fx_rate": 1.3019,
-        "fx_date": "2026-12-02"
+        "gbp": 6178.08,
+        "fx_rate": 1.2949,
+        "fx_date": "2026-12-04"
       },
       "images": [
         "https://bringatrailer.com/wp-content/uploads/2026/11/P1118639-scaled-copy-2026-11-25-y9p-b1105b5151919ea97abf52f1f9270d5d.jpg?w=470&h=318&crop=1"
       ],
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-12-02",
@@ -394,6 +511,17 @@
             "gbp": 5607.19,
             "fx_rate": 1.3019,
             "fx_date": "2026-12-02"
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "active",
+          "price": {
+            "amount": 8000.0,
+            "currency": "USD",
+            "gbp": 6178.08,
+            "fx_rate": 1.2949,
+            "fx_date": "2026-12-04"
           }
         }
       ],
@@ -459,7 +587,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:128222490363",
@@ -519,7 +648,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:YBdVY1z1e1W",
@@ -617,7 +746,7 @@
       "images": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/612468f2-bd56-4105-a9ab-56b6f436aa2b?rule=$_2.AUTO"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
       "history": [
@@ -631,6 +760,10 @@
             "fx_rate": 1.1975,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -640,8 +773,7 @@
           "title similarity 0.88",
           "same country (DE)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:800974448855",
@@ -678,7 +810,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-28",
@@ -857,7 +989,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/BOQAAeSwIvJqfAz8/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-01",
       "history": [
@@ -871,6 +1003,10 @@
             "fx_rate": 1.3098,
             "fx_date": "2026-11-24"
           }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -881,8 +1017,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:ptFR1b1Nb1d",
@@ -982,7 +1117,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-24",
@@ -1730,7 +1865,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-14",
@@ -2148,7 +2283,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-09",
@@ -2217,7 +2352,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-11-09",
@@ -3725,7 +3860,7 @@
       "images": [
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/33/3340ec52-9c86-49b3-b217-08e063bb1d71?rule=kijijica-200-jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-10-25",
       "last_seen": "2026-12-01",
       "history": [
@@ -3739,14 +3874,17 @@
             "fx_rate": 1.8709,
             "fx_date": "2026-10-23"
           }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:147649787999",
@@ -4088,7 +4226,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:128147465082",
@@ -4703,7 +4841,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:257797991272",
@@ -5051,7 +5190,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-10-11",
@@ -6190,7 +6329,7 @@
       "images": [
         "https://img-us-2.trovit.com/1H1I5121xm1U1V/1H1I5121xm1U1V.1_11.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-09-29",
       "last_seen": "2026-12-01",
       "history": [
@@ -6234,14 +6373,17 @@
             "fx_rate": 1.3056,
             "fx_date": "2026-12-01"
           }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "bringatrailer:1980-toyota-pickup-18",
@@ -6757,7 +6899,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-26",
@@ -7166,7 +7308,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-26",
@@ -7641,7 +7783,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-09-26",
@@ -7815,7 +7957,7 @@
       "images": [
         "https://barnfinds.com/wp-content/uploads/2019/10/1979-Toyota-Pickup-2WD-Pizza-Planet-Tribute-Front-Quarter-e1572410806377-630x390.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-09-26",
       "last_seen": "2026-12-01",
       "history": [
@@ -7829,14 +7971,17 @@
             "fx_rate": 1.3252,
             "fx_date": "2026-09-25"
           }
+        },
+        {
+          "date": "2026-12-05",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     }
   ]
 }
