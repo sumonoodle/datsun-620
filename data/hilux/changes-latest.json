@@ -1,61 +1,30 @@
 {
-  "date": "2026-12-05",
-  "new": [
-    "bringatrailer:1982-toyota-pickup-63",
-    "trovit:G1E1X1A1S1r1n1K"
-  ],
+  "date": "2026-12-06",
+  "new": [],
   "price_changed": [
     {
-      "id": "bringatrailer:1983-toyota-pickup-54",
-      "old_gbp": 5607.19,
-      "new_gbp": 6178.08,
-      "pct": 10.2
+      "id": "bringatrailer:1982-toyota-pickup-63",
+      "old_gbp": 7722.6,
+      "new_gbp": 8494.86,
+      "pct": 10.0
     }
   ],
   "status_changed": [
     {
-      "id": "kleinanzeigen:3583925177",
+      "id": "trovit:kF1op1Xwd1n",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    },
+    {
+      "id": "ebay:128222490363",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "ebay:257871174235",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "kijiji:1745251673",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "trovit:1H1I5121xm1U1V",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "barnfinds:toy-story-tribute-1979-toyota-pickup",
+      "id": "trovit:eg1Wr61q1f16",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "bringatrailer:1982-toyota-pickup-63",
-      "prior_id": "bringatrailer:1982-toyota-pickup-62",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)"
-      ]
-    },
-    {
-      "id": "trovit:G1E1X1A1S1r1n1K",
-      "prior_id": "trovit:YBdVY1z1e1W",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    }
-  ]
+  "possible_relists": []
 }

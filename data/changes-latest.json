@@ -1,13 +1,19 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "new": [
-    "classiccars:CC-2134430"
+    "classiccars:CC-2134718"
   ],
   "price_changed": [],
-  "status_changed": [],
+  "status_changed": [
+    {
+      "id": "classiccars:CC-2105396",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    }
+  ],
   "possible_relists": [
     {
-      "id": "classiccars:CC-2134430",
+      "id": "classiccars:CC-2134718",
       "prior_id": "classiccars:CC-2104154",
       "reasons": [
         "title similarity 0.93",
