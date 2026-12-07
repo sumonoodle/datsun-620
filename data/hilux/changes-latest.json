@@ -1,27 +1,15 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "new": [],
-  "price_changed": [
-    {
-      "id": "bringatrailer:1982-toyota-pickup-63",
-      "old_gbp": 7722.6,
-      "new_gbp": 8494.86,
-      "pct": 10.0
-    }
-  ],
+  "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:kF1op1Xwd1n",
+      "id": "trovit:911H1lLVGR",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "ebay:128222490363",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "trovit:eg1Wr61q1f16",
+      "id": "trovit:12y1l1a1P1C1l1r",
       "old_status": "active",
       "new_status": "withdrawn"
     }

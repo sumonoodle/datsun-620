@@ -1,24 +1,83 @@
 {
-  "date": "2026-12-06",
-  "new": [
-    "classiccars:CC-2134718"
-  ],
+  "date": "2026-12-07",
+  "new": [],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "classiccars:CC-2105396",
+      "id": "classiccars:CC-2133849",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2133808",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2131543",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2131495",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2130750",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2124971",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2124735",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2124711",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2123261",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2121022",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2117962",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2013433",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2001191",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-1975745",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-1869635",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "classiccars:CC-2134718",
-      "prior_id": "classiccars:CC-2104154",
-      "reasons": [
-        "title similarity 0.93",
-        "same country (US)"
-      ]
-    }
-  ]
+  "possible_relists": []
 }
