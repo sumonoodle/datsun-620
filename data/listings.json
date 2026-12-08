@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "listings": [
     {
       "id": "classiccars:CC-2134718",
@@ -30,7 +30,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-06",
@@ -82,7 +82,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-05",
@@ -974,7 +974,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-30",
@@ -1026,7 +1026,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-07",
@@ -1732,7 +1732,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-10",
@@ -1781,7 +1781,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-10",
@@ -1830,7 +1830,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-10",
@@ -1879,7 +1879,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-10",
@@ -2199,7 +2199,7 @@
       "images": [
         "https://www.goo-net-exchange.com/common/assets/img/common/other/trusted_deaer_list.png"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-09-07",
       "last_seen": "2026-12-05",
       "history": [
@@ -2258,14 +2258,17 @@
             "fx_rate": 209.34,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-08",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:1V1W1m1Qa8jt",
@@ -3369,7 +3372,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-08-03",
@@ -3730,7 +3733,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-07-17",

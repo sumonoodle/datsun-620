@@ -1,6 +1,65 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "listings": [
+    {
+      "id": "trovit:1J1KJ1N161f51Y",
+      "source": "trovit",
+      "source_listing_id": "1J1KJ1N161f51Y",
+      "url": "https://rd.clk.thribee.com/id.1J1KJ1N161f51Y/origin.1/section.1/section_type.1/country.us/vertical.cars/iuid.776579trovit-web-886668966-tllxg6b17e2a0e26ce/tracking.%7B%7D/what_d.toyota%20hilux/page.1/cookieid.10211606b17e2a0e23d15.05632580/pos.2/timestamp.1796727456/sign.0sdobm1HBocFeFvX5w7CRw%3D%3D/",
+      "title": "1980 Toyota Hilux",
+      "title_translated": null,
+      "description_snippet": "This Toyota pickup is in mint condition.",
+      "year": 1980,
+      "country": "US",
+      "region": "33149, Miami-Dade County, FL",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 22141.0,
+        "currency": "USD",
+        "gbp": 17049.9,
+        "fx_rate": 1.2986,
+        "fx_date": "2026-12-07"
+      },
+      "images": [
+        "https://img-us-2.trovit.com/1J1KJ1N161f51Y/1J1KJ1N161f51Y.1_11.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17049.9,
+            "fx_rate": 1.2986,
+            "fx_date": "2026-12-07"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "trovit:YBdVY1z1e1W",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
     {
       "id": "trovit:G1E1X1A1S1r1n1K",
       "source": "trovit",
@@ -34,7 +93,7 @@
       "images": [
         "https://img-us-2.trovit.com/G1E1X1A1S1r1n1K/G1E1X1A1S1r1n1K.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "history": [
@@ -48,6 +107,10 @@
             "fx_rate": 1.2949,
             "fx_date": "2026-12-04"
           }
+        },
+        {
+          "date": "2026-12-08",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -58,8 +121,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-63",
@@ -96,7 +158,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-05",
@@ -165,7 +227,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-04",
@@ -220,7 +282,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-04",
@@ -278,7 +340,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-04",
@@ -337,7 +399,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-04",
@@ -395,7 +457,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-04",
@@ -453,7 +515,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-02",
@@ -512,7 +574,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-12-02",
@@ -599,7 +661,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:128222490363",
@@ -824,7 +887,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-28",
@@ -1131,7 +1194,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-24",
@@ -1291,7 +1354,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:147Rp1_1n1zc",
@@ -1739,7 +1802,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1q1E1Rp18-41u",
@@ -1902,7 +1966,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-14",
@@ -2320,7 +2384,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-09",
@@ -2389,7 +2453,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-11-09",
@@ -5233,7 +5297,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-10-11",
@@ -6942,7 +7006,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-26",
@@ -7351,7 +7415,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-26",
@@ -7826,7 +7890,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "history": [
         {
           "date": "2026-09-26",

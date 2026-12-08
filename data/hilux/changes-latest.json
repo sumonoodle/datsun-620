@@ -1,18 +1,25 @@
 {
-  "date": "2026-12-07",
-  "new": [],
+  "date": "2026-12-08",
+  "new": [
+    "trovit:1J1KJ1N161f51Y"
+  ],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:911H1lLVGR",
-      "old_status": "withdrawn",
-      "new_status": "active"
-    },
-    {
-      "id": "trovit:12y1l1a1P1C1l1r",
+      "id": "trovit:G1E1X1A1S1r1n1K",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": []
+  "possible_relists": [
+    {
+      "id": "trovit:1J1KJ1N161f51Y",
+      "prior_id": "trovit:YBdVY1z1e1W",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    }
+  ]
 }

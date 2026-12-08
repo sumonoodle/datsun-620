@@ -1,80 +1,10 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "new": [],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "classiccars:CC-2133849",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2133808",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2131543",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2131495",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2130750",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2124971",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2124735",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2124711",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2123261",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2121022",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2117962",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2013433",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-2001191",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-1975745",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "classiccars:CC-1869635",
+      "id": "goonet_exchange:700040377430260602001",
       "old_status": "active",
       "new_status": "withdrawn"
     }

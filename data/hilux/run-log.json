@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "started_at": "2026-12-07T08:14:09+00:00",
+  "date": "2026-12-08",
+  "started_at": "2026-12-08T10:57:03+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 29,
+      "consecutive_failures": 30,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -70,7 +70,7 @@
     {
       "source": "kleinanzeigen",
       "ok": true,
-      "records": 2,
+      "records": 1,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -81,7 +81,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 71
+      "consecutive_zero_runs": 72
     },
     {
       "source": "carsensor",
@@ -89,7 +89,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 68
+      "consecutive_zero_runs": 69
     },
     {
       "source": "yahoo_auctions",
@@ -97,7 +97,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 70
+      "consecutive_zero_runs": 71
     },
     {
       "source": "truck2hand",
@@ -105,7 +105,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "flex",
@@ -113,14 +113,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "kuruma_ex",
       "ok": false,
       "records": 0,
       "note": "Client error '429 Too Many Requests' for url 'https://kuruma-ex.jp/usedcar/search/result/maker/TO/shashu/S112/year_max/1989'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "consecutive_zero_runs": 71,
       "expected_blocked": false
     },
@@ -130,15 +130,16 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 71
+      "consecutive_zero_runs": 72
     },
     {
       "source": "classic_trader",
-      "ok": true,
+      "ok": false,
       "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 71
+      "note": "The read operation timed out",
+      "consecutive_failures": 1,
+      "consecutive_zero_runs": 71,
+      "expected_blocked": false
     },
     {
       "source": "gumtree_uk",
@@ -146,14 +147,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 55,
+      "consecutive_failures": 56,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -163,7 +164,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "carfromjapan",
@@ -171,14 +172,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 49,
+      "consecutive_failures": 50,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -188,7 +189,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 37
+      "consecutive_zero_runs": 38
     },
     {
       "source": "hagerty",
@@ -196,7 +197,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     }
   ],
   "totals": {
