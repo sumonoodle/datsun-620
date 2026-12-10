@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "listings": [
     {
       "id": "trovit:1bG41f1g1K171h",
@@ -58,7 +58,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1Q1d1h1W1NJ1Y1m",
@@ -95,7 +96,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-09",
@@ -172,7 +173,8 @@
           "same country (US)",
           "price within 10%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:257891313173",
@@ -209,7 +211,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-09",
@@ -268,7 +270,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-09",
@@ -350,7 +352,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:G1E1X1A1S1r1n1K",
@@ -450,7 +452,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-05",
@@ -519,7 +521,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-04",
@@ -574,7 +576,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-04",
@@ -655,7 +657,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2133919",
@@ -692,7 +694,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-04",
@@ -750,7 +752,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-04",
@@ -831,7 +833,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "bringatrailer:1983-toyota-pickup-54",
@@ -868,7 +870,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-12-02",
@@ -946,7 +948,7 @@
       "images": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a9faf0-631a-464f-922b-cbf2b7114e87?rule=$_2.AUTO"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-07",
       "history": [
@@ -960,14 +962,17 @@
             "fx_rate": 1.1975,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:128222490363",
@@ -1192,7 +1197,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-11-28",
@@ -1499,7 +1504,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-11-24",
@@ -2071,7 +2076,7 @@
       "images": [
         "https://img-us-2.trovit.com/911H1lLVGR/911H1lLVGR.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-16",
       "last_seen": "2026-12-07",
       "history": [
@@ -2100,6 +2105,10 @@
             "fx_rate": 1.2949,
             "fx_date": "2026-12-04"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -2110,8 +2119,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:1q1E1Rp18-41u",
@@ -2274,7 +2282,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-11-14",
@@ -2373,11 +2381,11 @@
         "fx_date": "2026-11-11"
       },
       "images": [
-        "https://img-us-2.trovit.com/1Q1vf1VY1g1a1O/1Q1vf1VY1g1a1O.1_10.jpg"
+        "https://img-us-2.trovit.com/1Q1vf1VY1g1a1O/1Q1vf1VY1g1a1O.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-11-12",
@@ -2393,6 +2401,17 @@
         {
           "date": "2026-11-16",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 16970.18,
+            "fx_rate": 1.3047,
+            "fx_date": "2026-12-09"
+          }
         }
       ],
       "relist": {
@@ -2725,7 +2744,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "barnfinds:corvette-powered-hilux-1982-toyota-pickup",
@@ -2762,7 +2781,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-11-09",
@@ -5606,7 +5625,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-10-11",
@@ -7315,7 +7334,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-09-26",
@@ -7724,7 +7743,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-09-26",
@@ -8199,7 +8218,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "history": [
         {
           "date": "2026-09-26",

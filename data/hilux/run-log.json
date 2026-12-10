@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "started_at": "2026-12-09T11:24:38+00:00",
+  "date": "2026-12-10",
+  "started_at": "2026-12-10T14:30:17+00:00",
   "sources": [
     {
       "source": "ebay",
       "ok": true,
-      "records": 5,
+      "records": 4,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 31,
+      "consecutive_failures": 32,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -77,11 +77,12 @@
     },
     {
       "source": "goonet_exchange",
-      "ok": true,
+      "ok": false,
       "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
+      "note": "all Goo-net Exchange Hilux indexes failed (https://www.goo-net-exchange.com/usedcars/TOYOTA/HILUX_PICK_UP/: The read operation timed out)",
+      "consecutive_failures": 1,
+      "consecutive_zero_runs": 73,
+      "expected_blocked": false
     },
     {
       "source": "carsensor",
@@ -89,7 +90,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 70
+      "consecutive_zero_runs": 71
     },
     {
       "source": "yahoo_auctions",
@@ -97,7 +98,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "truck2hand",
@@ -105,7 +106,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "flex",
@@ -113,7 +114,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "kuruma_ex",
@@ -121,7 +122,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "everycar",
@@ -129,7 +130,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
+      "consecutive_zero_runs": 74
     },
     {
       "source": "classic_trader",
@@ -137,7 +138,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "gumtree_uk",
@@ -145,14 +146,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 57,
+      "consecutive_failures": 58,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -162,7 +163,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "carfromjapan",
@@ -170,14 +171,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 51,
+      "consecutive_failures": 52,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -187,7 +188,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 39
+      "consecutive_zero_runs": 40
     },
     {
       "source": "hagerty",
@@ -195,14 +196,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     }
   ],
   "totals": {
-    "active": 24,
+    "active": 23,
     "by_country": {
       "US": 20,
-      "DE": 2,
+      "DE": 1,
       "CA": 1,
       "ZA": 1
     },
