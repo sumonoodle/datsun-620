@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "started_at": "2026-12-10T14:30:17+00:00",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T15:08:29+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -13,7 +13,7 @@
     {
       "source": "bringatrailer",
       "ok": true,
-      "records": 3,
+      "records": 2,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
+      "consecutive_zero_runs": 76
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 32,
+      "consecutive_failures": 33,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -77,55 +77,6 @@
     },
     {
       "source": "goonet_exchange",
-      "ok": false,
-      "records": 0,
-      "note": "all Goo-net Exchange Hilux indexes failed (https://www.goo-net-exchange.com/usedcars/TOYOTA/HILUX_PICK_UP/: The read operation timed out)",
-      "consecutive_failures": 1,
-      "consecutive_zero_runs": 73,
-      "expected_blocked": false
-    },
-    {
-      "source": "carsensor",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 71
-    },
-    {
-      "source": "yahoo_auctions",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
-    },
-    {
-      "source": "truck2hand",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
-    },
-    {
-      "source": "flex",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
-    },
-    {
-      "source": "kuruma_ex",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
-    },
-    {
-      "source": "everycar",
       "ok": true,
       "records": 0,
       "note": "",
@@ -133,15 +84,48 @@
       "consecutive_zero_runs": 74
     },
     {
-      "source": "classic_trader",
+      "source": "carsensor",
       "ok": true,
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 73
+      "consecutive_zero_runs": 72
     },
     {
-      "source": "gumtree_uk",
+      "source": "yahoo_auctions",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 74
+    },
+    {
+      "source": "truck2hand",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 76
+    },
+    {
+      "source": "flex",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 76
+    },
+    {
+      "source": "kuruma_ex",
+      "ok": false,
+      "records": 0,
+      "note": "Client error '429 Too Many Requests' for url 'https://kuruma-ex.jp/usedcar/search/result/maker/TO/shashu/S112/year_max/1989'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
+      "consecutive_failures": 1,
+      "consecutive_zero_runs": 73,
+      "expected_blocked": false
+    },
+    {
+      "source": "everycar",
       "ok": true,
       "records": 0,
       "note": "",
@@ -149,11 +133,27 @@
       "consecutive_zero_runs": 75
     },
     {
+      "source": "classic_trader",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 74
+    },
+    {
+      "source": "gumtree_uk",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 76
+    },
+    {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 58,
+      "consecutive_failures": 59,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -163,7 +163,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
+      "consecutive_zero_runs": 76
     },
     {
       "source": "carfromjapan",
@@ -171,14 +171,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
+      "consecutive_zero_runs": 76
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -188,7 +188,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 40
+      "consecutive_zero_runs": 41
     },
     {
       "source": "hagerty",
@@ -196,17 +196,17 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
+      "consecutive_zero_runs": 76
     }
   ],
   "totals": {
-    "active": 23,
+    "active": 20,
     "by_country": {
-      "US": 20,
+      "US": 17,
       "DE": 1,
       "CA": 1,
       "ZA": 1
     },
-    "median_gbp": 17046.62
+    "median_gbp": 16896.37
   }
 }

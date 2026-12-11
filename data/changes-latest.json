@@ -1,7 +1,13 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "new": [],
   "price_changed": [],
-  "status_changed": [],
+  "status_changed": [
+    {
+      "id": "goonet_exchange:700040377430260602001",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    }
+  ],
   "possible_relists": []
 }
