@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "listings": [
     {
       "id": "trovit:1bG41f1g1K171h",
@@ -34,7 +34,7 @@
       "images": [
         "https://img-us-2.trovit.com/1bG41f1g1K171h/1bG41f1g1K171h.1_11.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "history": [
@@ -48,6 +48,10 @@
             "fx_rate": 1.2991,
             "fx_date": "2026-12-08"
           }
+        },
+        {
+          "date": "2026-12-12",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -58,8 +62,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:1Q1d1h1W1NJ1Y1m",
@@ -96,7 +99,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-09",
@@ -149,7 +152,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/1jIAAeSwPpRqyT2S/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "history": [
@@ -163,6 +166,10 @@
             "fx_rate": 1.2991,
             "fx_date": "2026-12-08"
           }
+        },
+        {
+          "date": "2026-12-12",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -173,8 +180,7 @@
           "same country (US)",
           "price within 10%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:257891313173",
@@ -211,7 +217,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-09",
@@ -270,7 +276,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-09",
@@ -444,18 +450,18 @@
         "target_reasons": []
       },
       "price": {
-        "amount": 13599.0,
+        "amount": 17000.0,
         "currency": "USD",
-        "gbp": 10495.49,
+        "gbp": 13120.32,
         "fx_rate": 1.2957,
         "fx_date": "2026-12-11"
       },
       "images": [
         "https://bringatrailer.com/wp-content/uploads/2026/11/1982_toyota_pickup_1982_toyota_pickup_efda15a1-778d-41c9-bc84-8820ec264fc5-cxopg6-fcac0d4b86399d6cee84ca4061f6d8d0-15162be16ae4fbf8cea869a2091741ff-scaled-13c367f0980cb6ef58cf8c266f2af710.jpg?w=470&h=318&crop=1"
       ],
-      "status": "active",
+      "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-05",
@@ -486,6 +492,17 @@
             "amount": 13599.0,
             "currency": "USD",
             "gbp": 10495.49,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "status": "sold",
+          "price": {
+            "amount": 17000.0,
+            "currency": "USD",
+            "gbp": 13120.32,
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
@@ -535,7 +552,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-04",
@@ -590,7 +607,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-04",
@@ -711,7 +728,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-04",
@@ -769,7 +786,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-04",
@@ -890,7 +907,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-12-02",
@@ -1088,11 +1105,11 @@
         "fx_date": "2026-11-27"
       },
       "images": [
-        "https://img-us-2.trovit.com/YBdVY1z1e1W/YBdVY1z1e1W.1_10.jpg"
+        "https://img-us-2.trovit.com/YBdVY1z1e1W/YBdVY1z1e1W.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-11-28",
@@ -1108,6 +1125,17 @@
         {
           "date": "2026-12-01",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-12",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17088.06,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
         }
       ],
       "relist": {
@@ -1235,7 +1263,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:spjT13-1e1v",
@@ -1309,7 +1338,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1W1A1Nz151x1F1o",
@@ -1535,7 +1565,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-11-24",
@@ -2454,7 +2484,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:257846866551",
@@ -2816,7 +2846,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-11-09",
@@ -5660,7 +5690,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-10-11",
@@ -7369,7 +7399,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-09-26",
@@ -7778,7 +7808,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-09-26",
@@ -8253,7 +8283,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "history": [
         {
           "date": "2026-09-26",

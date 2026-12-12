@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-11",
-  "started_at": "2026-12-11T15:08:29+00:00",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T14:49:24+00:00",
   "sources": [
     {
       "source": "ebay",
       "ok": true,
-      "records": 4,
+      "records": 3,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 33,
+      "consecutive_failures": 34,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -81,7 +81,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "carsensor",
@@ -89,7 +89,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 72
+      "consecutive_zero_runs": 73
     },
     {
       "source": "yahoo_auctions",
@@ -97,7 +97,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 74
+      "consecutive_zero_runs": 75
     },
     {
       "source": "truck2hand",
@@ -105,7 +105,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     },
     {
       "source": "flex",
@@ -113,27 +113,10 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     },
     {
       "source": "kuruma_ex",
-      "ok": false,
-      "records": 0,
-      "note": "Client error '429 Too Many Requests' for url 'https://kuruma-ex.jp/usedcar/search/result/maker/TO/shashu/S112/year_max/1989'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
-      "consecutive_failures": 1,
-      "consecutive_zero_runs": 73,
-      "expected_blocked": false
-    },
-    {
-      "source": "everycar",
-      "ok": true,
-      "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
-    },
-    {
-      "source": "classic_trader",
       "ok": true,
       "records": 0,
       "note": "",
@@ -141,7 +124,7 @@
       "consecutive_zero_runs": 74
     },
     {
-      "source": "gumtree_uk",
+      "source": "everycar",
       "ok": true,
       "records": 0,
       "note": "",
@@ -149,11 +132,27 @@
       "consecutive_zero_runs": 76
     },
     {
+      "source": "classic_trader",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 75
+    },
+    {
+      "source": "gumtree_uk",
+      "ok": true,
+      "records": 0,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 77
+    },
+    {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 59,
+      "consecutive_failures": 60,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -163,7 +162,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     },
     {
       "source": "carfromjapan",
@@ -171,14 +170,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 53,
+      "consecutive_failures": 54,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -188,7 +187,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 41
+      "consecutive_zero_runs": 42
     },
     {
       "source": "hagerty",
@@ -196,13 +195,13 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 76
+      "consecutive_zero_runs": 77
     }
   ],
   "totals": {
-    "active": 20,
+    "active": 18,
     "by_country": {
-      "US": 17,
+      "US": 15,
       "DE": 1,
       "CA": 1,
       "ZA": 1
