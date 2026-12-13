@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "started_at": "2026-12-12T14:48:58+00:00",
+  "date": "2026-12-13",
+  "started_at": "2026-12-13T13:28:53+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -8,7 +8,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     },
     {
       "source": "bringatrailer",
@@ -23,7 +23,7 @@
       "ok": false,
       "records": 0,
       "note": "no JSON API and no embedded state found (needs JS rendering?)",
-      "consecutive_failures": 152,
+      "consecutive_failures": 153,
       "consecutive_zero_runs": 0,
       "expected_blocked": true
     },
@@ -32,7 +32,7 @@
       "ok": false,
       "records": 0,
       "note": "HTTP 403 (bot protection / blocked)",
-      "consecutive_failures": 152,
+      "consecutive_failures": 153,
       "consecutive_zero_runs": 0,
       "expected_blocked": true
     },
@@ -50,7 +50,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 30
+      "consecutive_zero_runs": 31
     },
     {
       "source": "yahoo_auctions",
@@ -58,14 +58,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 49
+      "consecutive_zero_runs": 50
     },
     {
       "source": "kaidee",
       "ok": false,
       "records": 0,
       "note": "all Kaidee queries failed (datsun: __NEXT_DATA__ missing (page layout changed or blocked?))",
-      "consecutive_failures": 81,
+      "consecutive_failures": 82,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -80,7 +80,7 @@
     {
       "source": "classiccars",
       "ok": true,
-      "records": 2,
+      "records": 15,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -91,7 +91,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     },
     {
       "source": "barnfinds",
@@ -99,25 +99,24 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 11
+      "consecutive_zero_runs": 12
     },
     {
       "source": "flex",
       "ok": false,
       "records": 0,
       "note": "zero stock cards parsed (page layout changed or blocked?)",
-      "consecutive_failures": 38,
+      "consecutive_failures": 39,
       "consecutive_zero_runs": 45,
       "expected_blocked": false
     },
     {
       "source": "kuruma_ex",
-      "ok": false,
-      "records": 0,
-      "note": "Client error '429 Too Many Requests' for url 'https://kuruma-ex.jp/usedcar/search/result/maker/NI/shashu/S061'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "consecutive_failures": 2,
-      "consecutive_zero_runs": 0,
-      "expected_blocked": false
+      "ok": true,
+      "records": 2,
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 0
     },
     {
       "source": "everycar",
@@ -125,7 +124,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 82
+      "consecutive_zero_runs": 83
     },
     {
       "source": "pistonheads",
@@ -133,32 +132,32 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     },
     {
       "source": "ratsun",
       "ok": true,
-      "records": 1,
+      "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 0
+      "consecutive_zero_runs": 1
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "all Retro Rides boards failed (cars-sale-1985-older: zero threads parsed (board layout changed or blocked?))",
-      "consecutive_failures": 34,
+      "consecutive_failures": 35,
       "consecutive_zero_runs": 6,
       "expected_blocked": false
     },
     {
       "source": "trovit",
       "ok": true,
-      "records": 1,
+      "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 0
+      "consecutive_zero_runs": 1
     },
     {
       "source": "kleinanzeigen",
@@ -166,16 +165,16 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     }
   ],
   "totals": {
-    "active": 11,
+    "active": 26,
     "by_country": {
-      "US": 3,
+      "US": 18,
       "TH": 5,
       "JP": 3
     },
-    "median_gbp": 4036.33
+    "median_gbp": 15864.01
   }
 }

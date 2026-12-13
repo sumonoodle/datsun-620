@@ -1,7 +1,141 @@
 {
-  "date": "2026-12-12",
-  "new": [],
+  "date": "2026-12-13",
+  "new": [
+    "classiccars:CC-2136189",
+    "classiccars:CC-2137664",
+    "classiccars:CC-2137585",
+    "classiccars:CC-2137439",
+    "classiccars:CC-2137436",
+    "classiccars:CC-2135407",
+    "classiccars:CC-2135919",
+    "classiccars:CC-2135422",
+    "classiccars:CC-2031481",
+    "classiccars:CC-2103500",
+    "classiccars:CC-2124171",
+    "classiccars:CC-2134280"
+  ],
   "price_changed": [],
-  "status_changed": [],
-  "possible_relists": []
+  "status_changed": [
+    {
+      "id": "classiccars:CC-2001191",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    },
+    {
+      "id": "classiccars:CC-1975745",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    },
+    {
+      "id": "classiccars:CC-2123261",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    }
+  ],
+  "possible_relists": [
+    {
+      "id": "classiccars:CC-2136189",
+      "prior_id": "classiccars:CC-2124971",
+      "reasons": [
+        "title similarity 0.94",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2137664",
+      "prior_id": "classiccars:CC-2124971",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2137585",
+      "prior_id": "classiccars:CC-2124971",
+      "reasons": [
+        "title similarity 0.94",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2137439",
+      "prior_id": "classiccars:CC-2133849",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2137436",
+      "prior_id": "classiccars:CC-1869635",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 11%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2135407",
+      "prior_id": "classiccars:CC-2131543",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2135919",
+      "prior_id": "classiccars:CC-2124735",
+      "reasons": [
+        "title similarity 0.94",
+        "same country (US)",
+        "price within 9%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2135422",
+      "prior_id": "classiccars:CC-2124971",
+      "reasons": [
+        "title similarity 0.94",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2031481",
+      "prior_id": "classiccars:CC-2130750",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 4%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2103500",
+      "prior_id": "classiccars:CC-2131543",
+      "reasons": [
+        "title similarity 0.94",
+        "same country (US)",
+        "price within 4%"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2124171",
+      "prior_id": "classiccars:CC-1869635",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)"
+      ]
+    },
+    {
+      "id": "classiccars:CC-2134280",
+      "prior_id": "classiccars:CC-2124735",
+      "reasons": [
+        "title similarity 0.88",
+        "same country (US)"
+      ]
+    }
+  ]
 }

@@ -1,6 +1,638 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "listings": [
+    {
+      "id": "classiccars:CC-2137664",
+      "source": "classiccars",
+      "source_listing_id": "CC-2137664",
+      "url": "https://classiccars.com/listings/view/2137664/1981-datsun-280zx-for-sale-in-cadillac-michigan-49601",
+      "title": "1981 Datsun 280ZX",
+      "title_translated": null,
+      "description_snippet": "This 1981 Datsun 280ZX features a 5-speed manual transmission and is in excellent condition. Importa",
+      "year": null,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 24900.0,
+        "currency": "USD",
+        "gbp": 19217.41,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/7664/62694495-1981-datsun-280zx-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 24900.0,
+            "currency": "USD",
+            "gbp": 19217.41,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124971",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2137585",
+      "source": "classiccars",
+      "source_listing_id": "CC-2137585",
+      "url": "https://classiccars.com/listings/view/2137585/1983-datsun-280zx-for-sale-in-cadillac-michigan-49601",
+      "title": "1983 Datsun 280ZX",
+      "title_translated": null,
+      "description_snippet": "1983 Datsun 280ZX 79,000 miles nice Datsun. No Rust. No leaks. No engine lights! Runs awesome. No is",
+      "year": null,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 24900.0,
+        "currency": "USD",
+        "gbp": 19217.41,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/7585/62693301-1983-datsun-280zx-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 24900.0,
+            "currency": "USD",
+            "gbp": 19217.41,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124971",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2137439",
+      "source": "classiccars",
+      "source_listing_id": "CC-2137439",
+      "url": "https://classiccars.com/listings/view/2137439/1969-datsun-1600-for-sale-in-cadillac-michigan-49601",
+      "title": "1969 Datsun 1600",
+      "title_translated": null,
+      "description_snippet": "Great opportunity to own a classic 1969 Datsun 1600 My Fair Lady Roadster. This complete convertible",
+      "year": null,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 9900.0,
+        "currency": "USD",
+        "gbp": 7640.66,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/7439/62691041-1969-datsun-1600-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 9900.0,
+            "currency": "USD",
+            "gbp": 7640.66,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2133849",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2137436",
+      "source": "classiccars",
+      "source_listing_id": "CC-2137436",
+      "url": "https://classiccars.com/listings/view/2137436/1973-datsun-240z-for-sale-in-cadillac-michigan-49601",
+      "title": "1973 Datsun 240Z",
+      "title_translated": null,
+      "description_snippet": "1973 240z. The whole car has been restored roteserie style. From top to bottom. The car was sanded d",
+      "year": 1973,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 54900.0,
+        "currency": "USD",
+        "gbp": 42370.92,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/7436/62691008-1973-datsun-240z-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 54900.0,
+            "currency": "USD",
+            "gbp": 42370.92,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-1869635",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 11%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2136189",
+      "source": "classiccars",
+      "source_listing_id": "CC-2136189",
+      "url": "https://classiccars.com/listings/view/2136189/1982-datsun-280zx-for-sale-in-medford-oregon-97504",
+      "title": "1982 Datsun 280ZX",
+      "title_translated": null,
+      "description_snippet": "For sale is a very nice, stock 280ZX 2+2 with 127k original miles. Brand new carpet, new upholstered",
+      "year": null,
+      "country": "US",
+      "region": "Medford Oregon",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 21000.0,
+        "currency": "USD",
+        "gbp": 16207.46,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/6189/62640946-1982-datsun-280zx-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 21000.0,
+            "currency": "USD",
+            "gbp": 16207.46,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124971",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2135919",
+      "source": "classiccars",
+      "source_listing_id": "CC-2135919",
+      "url": "https://classiccars.com/listings/view/2135919/1971-datsun-240z-for-sale-in-mesa-arizona-85204",
+      "title": "1971 Datsun 240Z",
+      "title_translated": null,
+      "description_snippet": "New Arrival! Details coming soon! Call 480-926-1344 for more information. Be sure to ask about our s",
+      "year": 1971,
+      "country": "US",
+      "region": "Mesa Arizona",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 45495.0,
+        "currency": "USD",
+        "gbp": 35112.29,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/5919/62626441-1971-datsun-240z-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 45495.0,
+            "currency": "USD",
+            "gbp": 35112.29,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124735",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)",
+          "price within 9%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2135422",
+      "source": "classiccars",
+      "source_listing_id": "CC-2135422",
+      "url": "https://classiccars.com/listings/view/2135422/1983-datsun-280zx-for-sale-in-kentwood-michigan-49512",
+      "title": "1983 Datsun 280ZX",
+      "title_translated": null,
+      "description_snippet": "Pop the T tops, slide into the red velour buckets, and take the long way home. This 1983 Datsun 280Z",
+      "year": null,
+      "country": "US",
+      "region": "Kentwood Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 20110.0,
+        "currency": "USD",
+        "gbp": 15520.57,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/5422/62602324-1983-datsun-280zx-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 20110.0,
+            "currency": "USD",
+            "gbp": 15520.57,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124971",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2135407",
+      "source": "classiccars",
+      "source_listing_id": "CC-2135407",
+      "url": "https://classiccars.com/listings/view/2135407/1968-datsun-2000-for-sale-in-grass-valley-california-95945",
+      "title": "1968 Datsun 2000",
+      "title_translated": null,
+      "description_snippet": "Presenting one of the nicest frame-off restored 1968 Datsun 2000 Roadsters out there. This vehicle f",
+      "year": null,
+      "country": "US",
+      "region": "Grass Valley California",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 39900.0,
+        "currency": "USD",
+        "gbp": 30794.17,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/5407/62601488-1968-datsun-2000-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 39900.0,
+            "currency": "USD",
+            "gbp": 30794.17,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2131543",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2134280",
+      "source": "classiccars",
+      "source_listing_id": "CC-2134280",
+      "url": "https://classiccars.com/listings/view/2134280/1974-datsun-260z-for-sale-in-grand-rapids-michigan-49548",
+      "title": "1974 Datsun 260Z",
+      "title_translated": null,
+      "description_snippet": "1974 Datsun 260Z&amp;amp;nbsp;- Same Owner For 27 Years- 2.6L Inline 6 Cylinder- 4 Speed Manual Transmis",
+      "year": 1974,
+      "country": "US",
+      "region": "Grand Rapids Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 21900.0,
+        "currency": "USD",
+        "gbp": 16902.06,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/213/4280/62549019-1974-datsun-260z-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 21900.0,
+            "currency": "USD",
+            "gbp": 16902.06,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2124735",
+        "reasons": [
+          "title similarity 0.88",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2124171",
+      "source": "classiccars",
+      "source_listing_id": "CC-2124171",
+      "url": "https://classiccars.com/listings/view/2124171/1973-datsun-240z-for-sale-in-fergus-ontario-n1m-0e1",
+      "title": "1973 Datsun 240Z",
+      "title_translated": null,
+      "description_snippet": "Turn heads and own a piece of automotive history with is beautiful 1973 Datsun 240z.  Representing t",
+      "year": 1973,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 42000.0,
+        "currency": "USD",
+        "gbp": 32414.91,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/212/4171/62100136-1973-datsun-240z-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 42000.0,
+            "currency": "USD",
+            "gbp": 32414.91,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-1869635",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2103500",
+      "source": "classiccars",
+      "source_listing_id": "CC-2103500",
+      "url": "https://classiccars.com/listings/view/2103500/1969-datsun-2000-for-sale-in-mesa-arizona-85204",
+      "title": "1969 Datsun 2000",
+      "title_translated": null,
+      "description_snippet": "Few classics embody the pure joy of driving like the 1969 Datsun 2000 Roadster. This charismatic roa",
+      "year": null,
+      "country": "US",
+      "region": "Mesa Arizona",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 38495.0,
+        "currency": "USD",
+        "gbp": 29709.81,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/210/3500/61114168-1969-datsun-2000-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 38495.0,
+            "currency": "USD",
+            "gbp": 29709.81,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2131543",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)",
+          "price within 4%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2031481",
+      "source": "classiccars",
+      "source_listing_id": "CC-2031481",
+      "url": "https://classiccars.com/listings/view/2031481/1979-datsun-280zx-for-sale-in-palmetto-florida-34221",
+      "title": "1979 Datsun 280ZX",
+      "title_translated": null,
+      "description_snippet": "Please visit www.Survivor-Cars.com for additional photos, information, and a video. This vehicle is ",
+      "year": 1979,
+      "country": "US",
+      "region": "Palmetto Florida",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": 23995.0,
+        "currency": "USD",
+        "gbp": 18518.95,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/203/1481/60167073-1979-datsun-280zx-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 23995.0,
+            "currency": "USD",
+            "gbp": 18518.95,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2130750",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 4%"
+        ]
+      }
+    },
     {
       "id": "classiccars:CC-2134718",
       "source": "classiccars",
@@ -51,7 +683,8 @@
           "title similarity 0.93",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2134430",
@@ -103,7 +736,8 @@
           "title similarity 0.93",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "classiccars:CC-2133849",
@@ -578,9 +1212,9 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/212/3261/62048717-1976-datsun-280z-thumb.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-12-04",
@@ -596,6 +1230,17 @@
         {
           "date": "2026-12-07",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 38850.0,
+            "currency": "USD",
+            "gbp": 29983.79,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
         }
       ],
       "relist": {
@@ -802,9 +1447,9 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/200/1191/55173853-1969-datsun-521-thumb.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-12-04",
@@ -820,6 +1465,17 @@
         {
           "date": "2026-12-07",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 17000.0,
+            "currency": "USD",
+            "gbp": 13120.32,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
         }
       ],
       "relist": {
@@ -858,9 +1514,9 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/197/5745/54229558-1980-datsun-280zx-thumb.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-12-04",
@@ -876,6 +1532,17 @@
         {
           "date": "2026-12-07",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-13",
+          "status": "active",
+          "price": {
+            "amount": 21500.0,
+            "currency": "USD",
+            "gbp": 16593.35,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
         }
       ],
       "relist": {
@@ -974,7 +1641,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-11-30",
@@ -1047,7 +1714,8 @@
           "title similarity 0.76",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:F1t31HD1N111L",
@@ -1732,7 +2400,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-09-10",
@@ -1781,7 +2449,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-09-10",
@@ -1830,7 +2498,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-09-10",
@@ -1879,7 +2547,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-09-10",
@@ -2201,7 +2869,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-09-07",
@@ -3383,7 +4051,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-08-03",
@@ -3744,7 +4412,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-13",
       "history": [
         {
           "date": "2026-07-17",
