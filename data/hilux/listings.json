@@ -1,6 +1,349 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "listings": [
+    {
+      "id": "trovit:8WE12y1jr1q",
+      "source": "trovit",
+      "source_listing_id": "8WE12y1jr1q",
+      "url": "https://rd.clk.thribee.com/id.8WE12y1jr1q/origin.1/section.1/section_type.1/country.us/vertical.cars/iuid.16trovit-web-57bc7f96db-lvxt46b1ff834f145c/tracking.%7B%7D/what_d.toyota%20hilux/page.1/cookieid.10211606b1ff834f114e9.75020678/pos.7/timestamp.1797257269/sign.g9g7ETSkkz9E7FUx90BgTA%3D%3D/",
+      "title": "1983 toyota pickup 4x4 (4 wheel drive) 2-door regular cab long bed (hilux)",
+      "title_translated": null,
+      "description_snippet": "1983 Toyota 4WD Pickup / Hilux HI! Thanks for checking this cool little truck out. Here is the run down 0n this 1983 toyota 4 wheel drive...",
+      "year": 1983,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": null,
+        "currency": "USD",
+        "gbp": null,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://img-us-2.trovit.com/8WE12y1jr1q/8WE12y1jr1q.1_10.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": null,
+            "currency": "USD",
+            "gbp": null,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": false,
+        "prior_id": null,
+        "reasons": []
+      }
+    },
+    {
+      "id": "kleinanzeigen:3598761862",
+      "source": "kleinanzeigen",
+      "source_listing_id": "3598761862",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-hilux/3598761862-216-8347",
+      "title": "Toyota Hilux",
+      "title_translated": null,
+      "description_snippet": "Zum Verkauf steht ein für sein Alter sehr gut erhaltener, robuster und seltener Toyota Hilux aus dem Jahr 1980. Er hat keinen Rost und der Lack ist für das Alter sehr gut in Schuss. Das Besondere ist, das er nur einen Vorbesitzer hatte, der aber a...",
+      "year": 1980,
+      "country": "DE",
+      "region": "88099 Neukirch",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": null,
+        "currency": "EUR",
+        "gbp": null,
+        "fx_rate": 1.1975,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c1123e9-e39e-48bc-8ec2-57bd1a6100cb?rule=$_2.AUTO"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": null,
+            "currency": "EUR",
+            "gbp": null,
+            "fx_rate": 1.1975,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": false,
+        "prior_id": null,
+        "reasons": []
+      }
+    },
+    {
+      "id": "ebay:801040880308",
+      "source": "ebay",
+      "source_listing_id": "801040880308",
+      "url": "https://www.ebay.com/itm/801040880308?_skw=1983+toyota+pickup&hash=itemba81c1d2b4:g:lL0AAeSwqeNrEfcg",
+      "title": "1983 Toyota Pickup 1/2 TON RN34",
+      "title_translated": null,
+      "description_snippet": null,
+      "year": 1983,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": "RN34",
+        "drive": "2WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 8500.0,
+        "currency": "USD",
+        "gbp": 6560.16,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://i.ebayimg.com/images/g/lL0AAeSwqeNrEfcg/s-l225.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": 8500.0,
+            "currency": "USD",
+            "gbp": 6560.16,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "ebay:117380999708",
+        "reasons": [
+          "title similarity 0.78",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "ebay:128249506970",
+      "source": "ebay",
+      "source_listing_id": "128249506970",
+      "url": "https://www.ebay.com/itm/128249506970?_skw=1982+toyota+pickup&hash=item1ddc442c9a:g:1~QAAeSwykppsFuL",
+      "title": "1982 Toyota Pickup / Cab Chassis",
+      "title_translated": null,
+      "description_snippet": null,
+      "year": 1982,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 36500.0,
+        "currency": "USD",
+        "gbp": 28170.1,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://i.ebayimg.com/images/g/1~QAAeSwykppsFuL/s-l225.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": 36500.0,
+            "currency": "USD",
+            "gbp": 28170.1,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "ebay:128231815494",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2142254",
+      "source": "classiccars",
+      "source_listing_id": "CC-2142254",
+      "url": "https://classiccars.com/listings/view/2142254/1982-toyota-pickup-for-sale-in-cadillac-michigan-49601",
+      "title": "1982 Toyota Pickup",
+      "title_translated": null,
+      "description_snippet": "I built this 1982 Toyota RN48 4x4 Pickup as my personal dream truck a frame-off restoration that tur",
+      "year": 1982,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": "RN48",
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 44900.0,
+        "currency": "USD",
+        "gbp": 34653.08,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/214/2254/62761802-1982-toyota-pickup-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": 44900.0,
+            "currency": "USD",
+            "gbp": 34653.08,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2104765",
+        "reasons": [
+          "title similarity 0.94",
+          "same country (US)"
+        ]
+      }
+    },
+    {
+      "id": "classiccars:CC-2141858",
+      "source": "classiccars",
+      "source_listing_id": "CC-2141858",
+      "url": "https://classiccars.com/listings/view/2141858/1980-toyota-pickup-for-sale-in-cadillac-michigan-49601",
+      "title": "1980 Toyota Pickup",
+      "title_translated": null,
+      "description_snippet": "Rare 1980 Toyota 4x4 pickup featuring the legendary 22R four-cylinder engine, factory solid front ax",
+      "year": 1980,
+      "country": "US",
+      "region": "Cadillac Michigan",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 15995.0,
+        "currency": "USD",
+        "gbp": 12344.68,
+        "fx_rate": 1.2957,
+        "fx_date": "2026-12-11"
+      },
+      "images": [
+        "https://photos.classiccars.com/cc-temp/listing/214/1858/62757065-1980-toyota-pickup-thumb.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": 15995.0,
+            "currency": "USD",
+            "gbp": 12344.68,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "classiccars:CC-2104765",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "trovit:1lN1O1vqS181F",
       "source": "trovit",
@@ -58,7 +401,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1bG41f1g1K171h",
@@ -176,7 +520,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:940154741625",
@@ -276,7 +621,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-12-09",
@@ -357,7 +702,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1J1KJ1N161f51Y",
@@ -520,7 +866,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-12-05",
@@ -629,7 +975,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:800999333589",
@@ -687,7 +1034,8 @@
           "title similarity 0.78",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:128231815494",
@@ -809,7 +1157,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2133647",
@@ -868,7 +1216,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:257881678694",
@@ -968,7 +1316,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-12-02",
@@ -1208,7 +1556,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "kleinanzeigen:3583925177",
@@ -1305,7 +1653,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/4dYAAeSw~hNq-6-N/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-11",
       "history": [
@@ -1319,14 +1667,17 @@
             "fx_rate": 1.3122,
             "fx_date": "2026-11-27"
           }
+        },
+        {
+          "date": "2026-12-14",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:spjT13-1e1v",
@@ -1361,7 +1712,7 @@
       "images": [
         "https://img-us-2.trovit.com/spjT13-1e1v/spjT13-1e1v.1_11.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-11",
       "history": [
@@ -1390,6 +1741,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-14",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1400,8 +1755,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:1W1A1Nz151x1F1o",
@@ -1627,7 +1981,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-11-24",
@@ -2197,11 +2551,11 @@
         "fx_date": "2026-11-13"
       },
       "images": [
-        "https://img-us-2.trovit.com/911H1lLVGR/911H1lLVGR.1_10.jpg"
+        "https://img-us-2.trovit.com/911H1lLVGR/911H1lLVGR.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-11-16",
@@ -2232,6 +2586,17 @@
         {
           "date": "2026-12-10",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17088.06,
+            "fx_rate": 1.2957,
+            "fx_date": "2026-12-11"
+          }
         }
       ],
       "relist": {
@@ -2911,7 +3276,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-11-09",
@@ -5755,7 +6120,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-10-11",
@@ -7464,7 +7829,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-09-26",
@@ -7873,7 +8238,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-09-26",
@@ -8348,7 +8713,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "history": [
         {
           "date": "2026-09-26",
