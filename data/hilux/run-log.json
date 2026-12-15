@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "started_at": "2026-12-14T14:07:11+00:00",
+  "date": "2026-12-15",
+  "started_at": "2026-12-15T19:32:55+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -13,7 +13,7 @@
     {
       "source": "bringatrailer",
       "ok": true,
-      "records": 2,
+      "records": 3,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -21,7 +21,7 @@
     {
       "source": "classiccars",
       "ok": true,
-      "records": 3,
+      "records": 2,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 36,
+      "consecutive_failures": 37,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -70,7 +70,7 @@
     {
       "source": "kleinanzeigen",
       "ok": true,
-      "records": 2,
+      "records": 1,
       "note": "",
       "consecutive_failures": 0,
       "consecutive_zero_runs": 0
@@ -81,7 +81,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 77
+      "consecutive_zero_runs": 78
     },
     {
       "source": "carsensor",
@@ -89,7 +89,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 75
+      "consecutive_zero_runs": 76
     },
     {
       "source": "yahoo_auctions",
@@ -97,7 +97,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 77
+      "consecutive_zero_runs": 78
     },
     {
       "source": "truck2hand",
@@ -105,7 +105,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "flex",
@@ -113,16 +113,15 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "kuruma_ex",
-      "ok": false,
+      "ok": true,
       "records": 0,
-      "note": "Client error '429 Too Many Requests' for url 'https://kuruma-ex.jp/usedcar/search/result/maker/TO/shashu/S112/year_max/1989'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
-      "consecutive_failures": 2,
-      "consecutive_zero_runs": 74,
-      "expected_blocked": false
+      "note": "",
+      "consecutive_failures": 0,
+      "consecutive_zero_runs": 75
     },
     {
       "source": "everycar",
@@ -130,7 +129,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 78
+      "consecutive_zero_runs": 79
     },
     {
       "source": "classic_trader",
@@ -138,7 +137,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 77
+      "consecutive_zero_runs": 78
     },
     {
       "source": "gumtree_uk",
@@ -146,14 +145,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 62,
+      "consecutive_failures": 63,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -163,7 +162,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "carfromjapan",
@@ -171,14 +170,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 56,
+      "consecutive_failures": 57,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -188,7 +187,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 44
+      "consecutive_zero_runs": 45
     },
     {
       "source": "hagerty",
@@ -196,17 +195,17 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 79
+      "consecutive_zero_runs": 80
     }
   ],
   "totals": {
-    "active": 23,
+    "active": 22,
     "by_country": {
-      "US": 19,
+      "US": 18,
       "DE": 2,
       "CA": 1,
       "ZA": 1
     },
-    "median_gbp": 16980.62
+    "median_gbp": 16739.25
   }
 }

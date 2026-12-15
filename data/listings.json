@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "listings": [
     {
       "id": "classiccars:CC-2138664",
@@ -30,7 +30,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-14",
@@ -106,7 +106,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2137585",
@@ -160,7 +160,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2137439",
@@ -214,7 +214,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2137436",
@@ -268,7 +268,7 @@
           "price within 11%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2136189",
@@ -321,7 +321,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2135919",
@@ -375,7 +375,7 @@
           "price within 9%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2135422",
@@ -428,7 +428,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2135407",
@@ -482,7 +482,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2134280",
@@ -535,7 +535,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2124171",
@@ -588,7 +588,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2103500",
@@ -642,7 +642,7 @@
           "price within 4%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2031481",
@@ -696,7 +696,7 @@
           "price within 4%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2134718",
@@ -725,7 +725,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/4718/62566290-1974-datsun-620-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
       "history": [
@@ -739,6 +739,10 @@
             "fx_rate": 1.2949,
             "fx_date": "2026-12-04"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -748,8 +752,7 @@
           "title similarity 0.93",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2134430",
@@ -778,7 +781,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/4430/62552683-1976-datsun-620-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-12",
       "history": [
@@ -792,6 +795,10 @@
             "fx_rate": 1.2949,
             "fx_date": "2026-12-04"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -801,8 +808,7 @@
           "title similarity 0.93",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2133849",
@@ -1316,7 +1322,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-2121022",
@@ -1552,7 +1558,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-1975745",
@@ -1620,7 +1626,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "classiccars:CC-1869635",
@@ -1709,7 +1715,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-11-30",
@@ -1759,7 +1765,7 @@
       "images": [
         "https://img-us-2.trovit.com/10131l1XPx1s1v/10131l1XPx1s1v.1_11.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-07",
       "last_seen": "2026-12-12",
       "history": [
@@ -1773,6 +1779,10 @@
             "fx_rate": 1.3385,
             "fx_date": "2026-11-06"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1782,8 +1792,7 @@
           "title similarity 0.76",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:F1t31HD1N111L",
@@ -2468,7 +2477,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-10",
@@ -2517,7 +2526,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-10",
@@ -2566,7 +2575,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-10",
@@ -2615,7 +2624,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-10",
@@ -2937,7 +2946,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-07",
@@ -4119,7 +4128,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-08-03",
@@ -4480,7 +4489,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-07-17",

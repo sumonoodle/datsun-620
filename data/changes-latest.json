@@ -1,19 +1,23 @@
 {
-  "date": "2026-12-14",
-  "new": [
-    "classiccars:CC-2138664"
-  ],
+  "date": "2026-12-15",
+  "new": [],
   "price_changed": [],
-  "status_changed": [],
-  "possible_relists": [
+  "status_changed": [
     {
-      "id": "classiccars:CC-2138664",
-      "prior_id": "classiccars:CC-2105396",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
+      "id": "classiccars:CC-2134718",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2134430",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "trovit:10131l1XPx1s1v",
+      "old_status": "active",
+      "new_status": "withdrawn"
     }
-  ]
+  ],
+  "possible_relists": []
 }

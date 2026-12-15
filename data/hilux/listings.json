@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "listings": [
+    {
+      "id": "bringatrailer:1982-toyota-pickup-64",
+      "source": "bringatrailer",
+      "source_listing_id": "1982-toyota-pickup-64",
+      "url": "https://bringatrailer.com/listing/1982-toyota-pickup-64/",
+      "title": "1982 Toyota Pickup SR5 4×4 5-Speed Project",
+      "title_translated": null,
+      "description_snippet": "This 1982 Toyota Pickup SR5 4x4 is a non-running project that is said to have been purchased new by one of the seller's cousins and was later acquired in 2021. It rolls on 15\" wheels and is equipped with a 2.4-liter 22R inline-four, a five-speed manual transmission, a dual-range transfer case, Aisin manually locking front hubs, front disc brakes,…",
+      "year": 1982,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 770.0,
+        "currency": "USD",
+        "gbp": 600.39,
+        "fx_rate": 1.2825,
+        "fx_date": "2026-12-15"
+      },
+      "images": [
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7036-scaled-copy-2026-12-11-g1w-a6bf8eeb00cc09322b6a5b5d0068dd6c.jpg?w=470&h=318&crop=1"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "active",
+          "price": {
+            "amount": 770.0,
+            "currency": "USD",
+            "gbp": 600.39,
+            "fx_rate": 1.2825,
+            "fx_date": "2026-12-15"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "bringatrailer:1982-toyota-pickup-63",
+        "reasons": [
+          "title similarity 0.89",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "trovit:8WE12y1jr1q",
       "source": "trovit",
@@ -32,11 +90,11 @@
         "fx_date": "2026-12-11"
       },
       "images": [
-        "https://img-us-2.trovit.com/8WE12y1jr1q/8WE12y1jr1q.1_10.jpg"
+        "https://img-us-2.trovit.com/8WE12y1jr1q/8WE12y1jr1q.1_11.jpg"
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-14",
@@ -109,7 +167,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:801040880308",
@@ -146,7 +205,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-14",
@@ -204,7 +263,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-14",
@@ -263,7 +322,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-14",
@@ -342,7 +401,8 @@
           "title similarity 1.00",
           "same country (US)"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1lN1O1vqS181F",
@@ -402,7 +462,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:1bG41f1g1K171h",
@@ -521,7 +581,7 @@
         "prior_id": null,
         "reasons": []
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:940154741625",
@@ -621,7 +681,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-09",
@@ -703,7 +763,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:1J1KJ1N161f51Y",
@@ -866,7 +926,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-05",
@@ -976,7 +1036,7 @@
         "prior_id": null,
         "reasons": []
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:800999333589",
@@ -1035,7 +1095,7 @@
           "same country (US)"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:128231815494",
@@ -1133,7 +1193,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/3919/62539697-1980-toyota-pickup-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-12",
       "history": [
@@ -1147,6 +1207,10 @@
             "fx_rate": 1.2982,
             "fx_date": "2026-12-03"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1156,8 +1220,7 @@
           "title similarity 1.00",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2133647",
@@ -1192,7 +1255,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/3647/62535792-1982-toyota-pickup-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-12",
       "history": [
@@ -1206,6 +1269,10 @@
             "fx_rate": 1.2982,
             "fx_date": "2026-12-03"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1215,8 +1282,7 @@
           "title similarity 0.94",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:257881678694",
@@ -1316,7 +1382,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-12-02",
@@ -1516,7 +1582,7 @@
       "images": [
         "https://img-us-2.trovit.com/YBdVY1z1e1W/YBdVY1z1e1W.1_11.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-12",
       "history": [
@@ -1545,6 +1611,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1555,8 +1625,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "kleinanzeigen:3583925177",
@@ -1981,7 +2050,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-11-24",
@@ -2607,7 +2676,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "trovit:1q1E1Rp18-41u",
@@ -3012,9 +3082,9 @@
       "images": [
         "https://img-us-2.trovit.com/F1TZn_1G1z16/F1TZn_1G1z16.1_11.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-11-10",
@@ -3030,6 +3100,17 @@
         {
           "date": "2026-11-14",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17263.94,
+            "fx_rate": 1.2825,
+            "fx_date": "2026-12-15"
+          }
         }
       ],
       "relist": {
@@ -3276,7 +3357,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-11-09",
@@ -6120,7 +6201,7 @@
       ],
       "status": "active",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-10-11",
@@ -7829,7 +7910,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-26",
@@ -8238,7 +8319,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-26",
@@ -8713,7 +8794,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "history": [
         {
           "date": "2026-09-26",
