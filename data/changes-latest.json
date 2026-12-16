@@ -1,20 +1,80 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "new": [],
   "price_changed": [],
   "status_changed": [
     {
-      "id": "classiccars:CC-2134718",
+      "id": "classiccars:CC-2137664",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "classiccars:CC-2134430",
+      "id": "classiccars:CC-2137585",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "trovit:10131l1XPx1s1v",
+      "id": "classiccars:CC-2137439",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2137436",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2136189",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2135919",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2135422",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2135407",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2134280",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2124171",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2103500",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2031481",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2123261",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-2001191",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "classiccars:CC-1975745",
       "old_status": "active",
       "new_status": "withdrawn"
     }

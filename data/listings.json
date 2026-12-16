@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "listings": [
     {
       "id": "classiccars:CC-2138664",
@@ -30,7 +30,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-12-14",
@@ -81,7 +81,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/7664/62694495-1981-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -95,6 +95,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -105,8 +109,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2137585",
@@ -135,7 +138,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/7585/62693301-1983-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -149,6 +152,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -159,8 +166,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2137439",
@@ -189,7 +195,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/7439/62691041-1969-datsun-1600-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -203,6 +209,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -213,8 +223,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2137436",
@@ -243,7 +252,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/7436/62691008-1973-datsun-240z-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -257,6 +266,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -267,8 +280,7 @@
           "same country (US)",
           "price within 11%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2136189",
@@ -297,7 +309,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/6189/62640946-1982-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -311,6 +323,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -320,8 +336,7 @@
           "title similarity 0.94",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2135919",
@@ -350,7 +365,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/5919/62626441-1971-datsun-240z-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -364,6 +379,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -374,8 +393,7 @@
           "same country (US)",
           "price within 9%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2135422",
@@ -404,7 +422,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/5422/62602324-1983-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -418,6 +436,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -427,8 +449,7 @@
           "title similarity 0.94",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2135407",
@@ -457,7 +478,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/5407/62601488-1968-datsun-2000-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -471,6 +492,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -481,8 +506,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2134280",
@@ -511,7 +535,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/213/4280/62549019-1974-datsun-260z-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -525,6 +549,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -534,8 +562,7 @@
           "title similarity 0.88",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2124171",
@@ -564,7 +591,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/212/4171/62100136-1973-datsun-240z-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -578,6 +605,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -587,8 +618,7 @@
           "title similarity 1.00",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2103500",
@@ -617,7 +647,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/210/3500/61114168-1969-datsun-2000-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -631,6 +661,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -641,8 +675,7 @@
           "same country (US)",
           "price within 4%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2031481",
@@ -671,7 +704,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/203/1481/60167073-1979-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "history": [
@@ -685,6 +718,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -695,8 +732,7 @@
           "same country (US)",
           "price within 4%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2134718",
@@ -1283,7 +1319,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/212/3261/62048717-1976-datsun-280z-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-13",
       "history": [
@@ -1312,6 +1348,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1321,8 +1361,7 @@
           "title similarity 0.84",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2121022",
@@ -1519,7 +1558,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/200/1191/55173853-1969-datsun-521-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-13",
       "history": [
@@ -1548,6 +1587,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1557,8 +1600,7 @@
           "title similarity 0.80",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-1975745",
@@ -1587,7 +1629,7 @@
       "images": [
         "https://photos.classiccars.com/cc-temp/listing/197/5745/54229558-1980-datsun-280zx-thumb.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-13",
       "history": [
@@ -1616,6 +1658,10 @@
             "fx_rate": 1.2957,
             "fx_date": "2026-12-11"
           }
+        },
+        {
+          "date": "2026-12-16",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1625,8 +1671,7 @@
           "title similarity 0.75",
           "same country (US)"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-1869635",
@@ -1715,7 +1760,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-11-30",
@@ -2477,7 +2522,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-09-10",
@@ -2526,7 +2571,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-09-10",
@@ -2575,7 +2620,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-09-10",
@@ -2624,7 +2669,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-09-10",
@@ -2946,7 +2991,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-09-07",
@@ -4128,7 +4173,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-08-03",
@@ -4489,7 +4534,7 @@
       ],
       "status": "active",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-07-17",

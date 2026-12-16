@@ -1,38 +1,56 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "new": [
-    "bringatrailer:1982-toyota-pickup-64"
+    "ebay:257900162257"
   ],
-  "price_changed": [],
+  "price_changed": [
+    {
+      "id": "bringatrailer:1982-toyota-pickup-64",
+      "old_gbp": 600.39,
+      "new_gbp": 779.73,
+      "pct": 29.9
+    }
+  ],
   "status_changed": [
     {
-      "id": "trovit:F1TZn_1G1z16",
+      "id": "trovit:eg1Wr61q1f16",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "classiccars:CC-2133919",
+      "id": "trovit:1lN1O1vqS181F",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "classiccars:CC-2133647",
+      "id": "trovit:1Q1d1h1W1NJ1Y1m",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "trovit:YBdVY1z1e1W",
+      "id": "ebay:128240856925",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "trovit:1Sa1xHRRK1R",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "ebay:800999333589",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
   "possible_relists": [
     {
-      "id": "bringatrailer:1982-toyota-pickup-64",
-      "prior_id": "bringatrailer:1982-toyota-pickup-63",
+      "id": "ebay:257900162257",
+      "prior_id": "ebay:257881678694",
       "reasons": [
-        "title similarity 0.89",
-        "same country (US)"
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
       ]
     }
   ]
