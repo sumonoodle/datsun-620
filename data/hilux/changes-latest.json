@@ -1,57 +1,30 @@
 {
-  "date": "2026-12-16",
-  "new": [
-    "ebay:257900162257"
-  ],
+  "date": "2026-12-17",
+  "new": [],
   "price_changed": [
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
-      "old_gbp": 600.39,
-      "new_gbp": 779.73,
-      "pct": 29.9
+      "old_gbp": 779.73,
+      "new_gbp": 862.07,
+      "pct": 10.6
     }
   ],
   "status_changed": [
     {
-      "id": "trovit:eg1Wr61q1f16",
-      "old_status": "withdrawn",
-      "new_status": "active"
-    },
-    {
-      "id": "trovit:1lN1O1vqS181F",
+      "id": "kleinanzeigen:3598761862",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "trovit:1Q1d1h1W1NJ1Y1m",
+      "id": "classiccars:CC-2141858",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "ebay:128240856925",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "trovit:1Sa1xHRRK1R",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "ebay:800999333589",
+      "id": "trovit:911H1lLVGR",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "ebay:257900162257",
-      "prior_id": "ebay:257881678694",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    }
-  ]
+  "possible_relists": []
 }
