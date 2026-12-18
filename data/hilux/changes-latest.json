@@ -1,27 +1,33 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "new": [],
   "price_changed": [
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
-      "old_gbp": 779.73,
-      "new_gbp": 862.07,
-      "pct": 10.6
+      "old_gbp": 862.07,
+      "new_gbp": 1095.98,
+      "pct": 27.1
+    },
+    {
+      "id": "kleinanzeigen:3581055401",
+      "old_gbp": 40164.0,
+      "new_gbp": 38571.19,
+      "pct": -4.0
     }
   ],
   "status_changed": [
     {
-      "id": "kleinanzeigen:3598761862",
+      "id": "trovit:1451j1s1z1r1Re",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    },
+    {
+      "id": "ebay:257891313173",
       "old_status": "active",
       "new_status": "withdrawn"
     },
     {
-      "id": "classiccars:CC-2141858",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    },
-    {
-      "id": "trovit:911H1lLVGR",
+      "id": "trovit:F1TZn_1G1z16",
       "old_status": "active",
       "new_status": "withdrawn"
     }
