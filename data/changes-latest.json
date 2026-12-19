@@ -1,7 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "new": [],
   "price_changed": [],
-  "status_changed": [],
+  "status_changed": [
+    {
+      "id": "carsensor:VU3133320108",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    }
+  ],
   "possible_relists": []
 }
