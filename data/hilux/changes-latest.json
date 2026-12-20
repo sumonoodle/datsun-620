@@ -1,46 +1,26 @@
 {
-  "date": "2026-12-19",
-  "new": [
-    "ebay:128258778675",
-    "bringatrailer:1981-toyota-pickup-39"
-  ],
+  "date": "2026-12-20",
+  "new": [],
   "price_changed": [
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
-      "old_gbp": 1095.98,
-      "new_gbp": 1797.44,
-      "pct": 64.0
+      "old_gbp": 1797.44,
+      "new_gbp": 1953.74,
+      "pct": 8.7
+    },
+    {
+      "id": "bringatrailer:1981-toyota-pickup-39",
+      "old_gbp": 8205.69,
+      "new_gbp": 11722.41,
+      "pct": 42.9
     }
   ],
   "status_changed": [
     {
-      "id": "trovit:YBdVY1z1e1W",
-      "old_status": "withdrawn",
-      "new_status": "active"
-    },
-    {
-      "id": "kleinanzeigen:3583925177",
-      "old_status": "withdrawn",
-      "new_status": "active"
+      "id": "trovit:eg1Wr61q1f16",
+      "old_status": "active",
+      "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "ebay:128258778675",
-      "prior_id": "ebay:128240856925",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    },
-    {
-      "id": "bringatrailer:1981-toyota-pickup-39",
-      "prior_id": "bringatrailer:1981-toyota-pickup-38",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)"
-      ]
-    }
-  ]
+  "possible_relists": []
 }
