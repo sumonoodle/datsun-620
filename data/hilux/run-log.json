@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "started_at": "2026-12-20T05:01:58+00:00",
+  "date": "2026-12-21",
+  "started_at": "2026-12-21T05:42:03+00:00",
   "sources": [
     {
       "source": "ebay",
@@ -48,14 +48,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "retrorides",
       "ok": false,
       "records": 0,
       "note": "zero threads parsed (board layout changed or blocked?)",
-      "consecutive_failures": 42,
+      "consecutive_failures": 43,
       "consecutive_zero_runs": 42,
       "expected_blocked": false
     },
@@ -81,7 +81,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     },
     {
       "source": "carsensor",
@@ -89,7 +89,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 81
+      "consecutive_zero_runs": 82
     },
     {
       "source": "yahoo_auctions",
@@ -97,7 +97,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "consecutive_zero_runs": 84
     },
     {
       "source": "truck2hand",
@@ -105,7 +105,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "flex",
@@ -113,7 +113,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "kuruma_ex",
@@ -121,7 +121,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 80
+      "consecutive_zero_runs": 81
     },
     {
       "source": "everycar",
@@ -129,15 +129,16 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 84
+      "consecutive_zero_runs": 85
     },
     {
       "source": "classic_trader",
-      "ok": true,
+      "ok": false,
       "records": 0,
-      "note": "",
-      "consecutive_failures": 0,
-      "consecutive_zero_runs": 83
+      "note": "searchResultsCount missing (search dialog moved?)",
+      "consecutive_failures": 1,
+      "consecutive_zero_runs": 83,
+      "expected_blocked": false
     },
     {
       "source": "gumtree_uk",
@@ -145,14 +146,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "gumtree_za",
       "ok": false,
       "records": 0,
       "note": "Client error '403 Forbidden' for url 'https://www.gumtree.co.za/s-cars-bakkies/toyota~hilux~petrol/v1c9077a3mamofup1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat",
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "consecutive_zero_runs": 0,
       "expected_blocked": false
     },
@@ -162,7 +163,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "carfromjapan",
@@ -170,14 +171,14 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     },
     {
       "source": "goonet",
       "ok": false,
       "records": 0,
       "note": "all Goo-net Hilux pages failed (https://www.goo-net.com/usedcar/brand-TOYOTA/car-HILUX/model--1-10104114/: timed out)",
-      "consecutive_failures": 62,
+      "consecutive_failures": 63,
       "consecutive_zero_runs": 23,
       "expected_blocked": false
     },
@@ -187,7 +188,7 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 50
+      "consecutive_zero_runs": 51
     },
     {
       "source": "hagerty",
@@ -195,17 +196,17 @@
       "records": 0,
       "note": "",
       "consecutive_failures": 0,
-      "consecutive_zero_runs": 85
+      "consecutive_zero_runs": 86
     }
   ],
   "totals": {
-    "active": 18,
+    "active": 17,
     "by_country": {
-      "US": 14,
+      "US": 13,
       "DE": 2,
       "CA": 1,
       "ZA": 1
     },
-    "median_gbp": 16661.94
+    "median_gbp": 16873.19
   }
 }
