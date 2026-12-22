@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "listings": [
+    {
+      "id": "trovit:1w1t1HZ71l12Z",
+      "source": "trovit",
+      "source_listing_id": "1w1t1HZ71l12Z",
+      "url": "https://rd.clk.thribee.com/id.1w1t1HZ71l12Z/origin.1/section.1/section_type.1/country.us/vertical.cars/iuid.982630trovit-web-78dd98bb5d-jq5pn6b2a1c6a5a35b/tracking.%7B%7D/what_d.datsun%20620/page.1/cookieid.10211606b2a1c6a5a0484.62920820/pos.1/timestamp.1797921898/sign.5Y8ZEEy9G7zrVejOBCFs2g%3D%3D/",
+      "title": "1976 Datsun 620 Pickup",
+      "title_translated": null,
+      "description_snippet": "1976 Datsun 620 Pickup Vehicle Details 1976 Datsun Long Bed Pickup, I purchased this Datsun from the original owner approximately nine years...",
+      "year": 1976,
+      "country": "US",
+      "region": "",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "price": {
+        "amount": null,
+        "currency": "USD",
+        "gbp": null,
+        "fx_rate": 1.2786,
+        "fx_date": "2026-12-21"
+      },
+      "images": [
+        "https://img-us-2.trovit.com/1w1t1HZ71l12Z/1w1t1HZ71l12Z.1_10.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "active",
+          "price": {
+            "amount": null,
+            "currency": "USD",
+            "gbp": null,
+            "fx_rate": 1.2786,
+            "fx_date": "2026-12-21"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "trovit:10131l1XPx1s1v",
+        "reasons": [
+          "title similarity 0.87",
+          "same country (US)"
+        ]
+      }
+    },
     {
       "id": "kleinanzeigen:3604530286",
       "source": "kleinanzeigen",
@@ -30,7 +82,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-12-21",
@@ -79,7 +131,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-12-14",
@@ -1809,7 +1861,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-11-30",
@@ -2571,7 +2623,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-09-10",
@@ -2620,7 +2672,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-09-10",
@@ -2669,7 +2721,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-09-10",
@@ -2718,7 +2770,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-09-10",
@@ -3040,7 +3092,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-09-07",
@@ -4139,7 +4191,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-08-12",
@@ -4233,7 +4285,7 @@
       ],
       "status": "active",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "history": [
         {
           "date": "2026-08-03",
@@ -4592,7 +4644,7 @@
       "images": [
         "https://image.kuruma-ex.jp/kuruma/filter/?width=214&height=170&quality=100&url=https://ccsrpcma.carsensor.net/CSphoto/bkkn/059/489/U00030059489/U00030059489_001L.JPG"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-07-17",
       "last_seen": "2026-12-18",
       "history": [
@@ -4636,14 +4688,17 @@
             "fx_rate": 211.62,
             "fx_date": "2026-11-13"
           }
+        },
+        {
+          "date": "2026-12-22",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "classiccars:CC-2079740",

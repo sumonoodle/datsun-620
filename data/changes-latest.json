@@ -1,9 +1,24 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "new": [
-    "kleinanzeigen:3604530286"
+    "trovit:1w1t1HZ71l12Z"
   ],
   "price_changed": [],
-  "status_changed": [],
-  "possible_relists": []
+  "status_changed": [
+    {
+      "id": "kuruma_ex:ccVU3133320108",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    }
+  ],
+  "possible_relists": [
+    {
+      "id": "trovit:1w1t1HZ71l12Z",
+      "prior_id": "trovit:10131l1XPx1s1v",
+      "reasons": [
+        "title similarity 0.87",
+        "same country (US)"
+      ]
+    }
+  ]
 }

@@ -1,37 +1,25 @@
 {
-  "date": "2026-12-21",
-  "new": [
-    "trovit:1w151Y1ruP1F11"
-  ],
+  "date": "2026-12-22",
+  "new": [],
   "price_changed": [
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
-      "old_gbp": 1953.74,
-      "new_gbp": 2305.41,
-      "pct": 18.0
+      "old_gbp": 2305.41,
+      "new_gbp": 3363.05,
+      "pct": 45.9
     }
   ],
   "status_changed": [
     {
-      "id": "ebay:128249506970",
+      "id": "bringatrailer:1982-toyota-pickup-64",
       "old_status": "active",
-      "new_status": "withdrawn"
+      "new_status": "sold"
     },
     {
-      "id": "trovit:1451j1s1z1r1Re",
-      "old_status": "active",
-      "new_status": "withdrawn"
+      "id": "trovit:1J1KJ1N161f51Y",
+      "old_status": "withdrawn",
+      "new_status": "active"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "trovit:1w151Y1ruP1F11",
-      "prior_id": "trovit:1lN1O1vqS181F",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    }
-  ]
+  "possible_relists": []
 }
