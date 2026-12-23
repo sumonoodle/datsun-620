@@ -1,22 +1,17 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "new": [
-    "trovit:1w1t1HZ71l12Z"
+    "bringatrailer:1979-datsun-620-2",
+    "trovit:uOA1FM1DCI"
   ],
   "price_changed": [],
-  "status_changed": [
-    {
-      "id": "kuruma_ex:ccVU3133320108",
-      "old_status": "active",
-      "new_status": "withdrawn"
-    }
-  ],
+  "status_changed": [],
   "possible_relists": [
     {
-      "id": "trovit:1w1t1HZ71l12Z",
-      "prior_id": "trovit:10131l1XPx1s1v",
+      "id": "trovit:uOA1FM1DCI",
+      "prior_id": "trovit:fk81l151Gp1q",
       "reasons": [
-        "title similarity 0.87",
+        "title similarity 0.82",
         "same country (US)"
       ]
     }
