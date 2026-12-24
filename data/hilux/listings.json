@@ -1,6 +1,124 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "listings": [
+    {
+      "id": "ebay:257912005351",
+      "source": "ebay",
+      "source_listing_id": "257912005351",
+      "url": "https://www.ebay.com/itm/257912005351?_skw=1980+toyota+pickup&hash=item3c0cc0e2e7:g:BOQAAeSwIvJqfAz8",
+      "title": "1980 Toyota SR5 4x4 Pick Up",
+      "title_translated": null,
+      "description_snippet": null,
+      "year": 1980,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "4WD",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 74950.0,
+        "currency": "USD",
+        "gbp": 58729.04,
+        "fx_rate": 1.2762,
+        "fx_date": "2026-12-23"
+      },
+      "images": [
+        "https://i.ebayimg.com/images/g/BOQAAeSwIvJqfAz8/s-l225.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "active",
+          "price": {
+            "amount": 74950.0,
+            "currency": "USD",
+            "gbp": 58729.04,
+            "fx_rate": 1.2762,
+            "fx_date": "2026-12-23"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "ebay:257891313173",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
+    {
+      "id": "ebay:128267002770",
+      "source": "ebay",
+      "source_listing_id": "128267002770",
+      "url": "https://www.ebay.com/itm/128267002770?_skw=1982+toyota+pickup&hash=item1ddd4f2392:g:1~QAAeSwykppsFuL",
+      "title": "1982 Toyota Pickup / Cab Chassis",
+      "title_translated": null,
+      "description_snippet": null,
+      "year": 1982,
+      "country": "US",
+      "region": null,
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 36500.0,
+        "currency": "USD",
+        "gbp": 28600.53,
+        "fx_rate": 1.2762,
+        "fx_date": "2026-12-23"
+      },
+      "images": [
+        "https://i.ebayimg.com/images/g/1~QAAeSwykppsFuL/s-l225.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "active",
+          "price": {
+            "amount": 36500.0,
+            "currency": "USD",
+            "gbp": 28600.53,
+            "fx_rate": 1.2762,
+            "fx_date": "2026-12-23"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "ebay:128249506970",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
     {
       "id": "trovit:1w151Y1ruP1F11",
       "source": "trovit",
@@ -34,7 +152,7 @@
       "images": [
         "https://img-us-2.trovit.com/1w151Y1ruP1F11/1w151Y1ruP1F11.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "history": [
@@ -48,6 +166,10 @@
             "fx_rate": 1.2796,
             "fx_date": "2026-12-18"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -58,8 +180,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:128258778675",
@@ -118,7 +239,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "bringatrailer:1981-toyota-pickup-39",
@@ -144,18 +266,18 @@
         "target_reasons": []
       },
       "price": {
-        "amount": 15000.0,
+        "amount": 16825.0,
         "currency": "USD",
-        "gbp": 11722.41,
-        "fx_rate": 1.2796,
-        "fx_date": "2026-12-18"
+        "gbp": 13183.67,
+        "fx_rate": 1.2762,
+        "fx_date": "2026-12-23"
       },
       "images": [
         "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_2259-scaled-copy-2026-12-16-bwf-3f9d95454c4d13594bf4ed6996d1ac45.jpg?w=470&h=318&crop=1"
       ],
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-19",
@@ -177,6 +299,17 @@
             "gbp": 11722.41,
             "fx_rate": 1.2796,
             "fx_date": "2026-12-18"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "status": "active",
+          "price": {
+            "amount": 16825.0,
+            "currency": "USD",
+            "gbp": 13183.67,
+            "fx_rate": 1.2762,
+            "fx_date": "2026-12-23"
           }
         }
       ],
@@ -246,7 +379,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
@@ -283,7 +417,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-15",
@@ -418,7 +552,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-14",
@@ -532,7 +666,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-14",
@@ -653,7 +787,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-14",
@@ -1185,7 +1319,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "trovit:G1E1X1A1S1r1n1K",
@@ -1285,7 +1419,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-12-05",
@@ -2042,7 +2176,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-11-28",
@@ -2441,7 +2575,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-11-24",
@@ -3766,7 +3900,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-11-09",
@@ -4188,7 +4322,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-60",
@@ -4930,9 +5065,9 @@
       "images": [
         "https://img-us-2.trovit.com/101m1F1q1ou1D1g/101m1F1q1ou1D1g.1_10.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-10-29",
@@ -4948,6 +5083,17 @@
         {
           "date": "2026-11-01",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17349.16,
+            "fx_rate": 1.2762,
+            "fx_date": "2026-12-23"
+          }
         }
       ],
       "relist": {
@@ -6669,7 +6815,8 @@
         "possible": false,
         "prior_id": null,
         "reasons": []
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:940001625076",
@@ -8360,7 +8507,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-09-26",
@@ -8769,7 +8916,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-09-26",
@@ -9244,7 +9391,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-09-26",

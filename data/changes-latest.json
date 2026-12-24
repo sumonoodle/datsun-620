@@ -1,19 +1,7 @@
 {
-  "date": "2026-12-23",
-  "new": [
-    "bringatrailer:1979-datsun-620-2",
-    "trovit:uOA1FM1DCI"
-  ],
+  "date": "2026-12-24",
+  "new": [],
   "price_changed": [],
   "status_changed": [],
-  "possible_relists": [
-    {
-      "id": "trovit:uOA1FM1DCI",
-      "prior_id": "trovit:fk81l151Gp1q",
-      "reasons": [
-        "title similarity 0.82",
-        "same country (US)"
-      ]
-    }
-  ]
+  "possible_relists": []
 }

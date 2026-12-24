@@ -1,18 +1,47 @@
 {
-  "date": "2026-12-23",
-  "new": [],
-  "price_changed": [],
+  "date": "2026-12-24",
+  "new": [
+    "ebay:257912005351",
+    "ebay:128267002770"
+  ],
+  "price_changed": [
+    {
+      "id": "bringatrailer:1981-toyota-pickup-39",
+      "old_gbp": 11722.41,
+      "new_gbp": 13183.67,
+      "pct": 12.5
+    }
+  ],
   "status_changed": [
     {
-      "id": "trovit:v8o1Ck1Fg1L",
+      "id": "trovit:101m1F1q1ou1D1g",
       "old_status": "withdrawn",
       "new_status": "active"
     },
     {
-      "id": "trovit:YBdVY1z1e1W",
+      "id": "trovit:1w151Y1ruP1F11",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": []
+  "possible_relists": [
+    {
+      "id": "ebay:257912005351",
+      "prior_id": "ebay:257891313173",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    },
+    {
+      "id": "ebay:128267002770",
+      "prior_id": "ebay:128249506970",
+      "reasons": [
+        "title similarity 1.00",
+        "same country (US)",
+        "price within 0%"
+      ]
+    }
+  ]
 }
