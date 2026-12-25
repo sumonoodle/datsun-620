@@ -1,6 +1,65 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "listings": [
+    {
+      "id": "trovit:istex16P1q",
+      "source": "trovit",
+      "source_listing_id": "istex16P1q",
+      "url": "https://rd.clk.thribee.com/id.istex16P1q/origin.1/section.1/section_type.1/country.us/vertical.cars/iuid.4019918trovit-web-85774b6454-wzxrg6b2e06b8d74eb/tracking.%7B%7D/what_d.toyota%20hilux/page.1/cookieid.10211606b2e06b8d71e13.85304692/pos.2/timestamp.1798178488/sign.XINJQ62eqv3uYVpdkHFPBg%3D%3D/",
+      "title": "1980 Toyota Hilux",
+      "title_translated": null,
+      "description_snippet": "This Toyota pickup is in mint condition.",
+      "year": 1980,
+      "country": "US",
+      "region": "33149, Miami-Dade County, FL",
+      "drive_side": "LHD",
+      "king_cab": {
+        "matched": false,
+        "matched_terms": [],
+        "body_style_check": "unavailable"
+      },
+      "variant": {
+        "chassis_code": null,
+        "drive": "unknown",
+        "target_match": false,
+        "target_reasons": []
+      },
+      "price": {
+        "amount": 22141.0,
+        "currency": "USD",
+        "gbp": 17331.51,
+        "fx_rate": 1.2775,
+        "fx_date": "2026-12-24"
+      },
+      "images": [
+        "https://img-us-2.trovit.com/istex16P1q/istex16P1q.1_10.jpg"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17331.51,
+            "fx_rate": 1.2775,
+            "fx_date": "2026-12-24"
+          }
+        }
+      ],
+      "relist": {
+        "possible": true,
+        "prior_id": "trovit:1w151Y1ruP1F11",
+        "reasons": [
+          "title similarity 1.00",
+          "same country (US)",
+          "price within 0%"
+        ]
+      }
+    },
     {
       "id": "ebay:257912005351",
       "source": "ebay",
@@ -36,7 +95,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-24",
@@ -95,7 +154,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-24",
@@ -240,7 +299,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "bringatrailer:1981-toyota-pickup-39",
@@ -277,7 +336,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-19",
@@ -380,7 +439,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
@@ -417,7 +476,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-15",
@@ -552,7 +611,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-14",
@@ -666,7 +725,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-14",
@@ -787,7 +846,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-14",
@@ -1279,7 +1338,7 @@
       "images": [
         "https://img-us-2.trovit.com/1J1KJ1N161f51Y/1J1KJ1N161f51Y.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-22",
       "history": [
@@ -1308,6 +1367,10 @@
             "fx_rate": 1.2786,
             "fx_date": "2026-12-21"
           }
+        },
+        {
+          "date": "2026-12-25",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -1318,8 +1381,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "trovit:G1E1X1A1S1r1n1K",
@@ -1419,7 +1481,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-12-05",
@@ -2176,7 +2238,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-11-28",
@@ -2575,7 +2637,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-11-24",
@@ -3900,7 +3962,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-11-09",
@@ -4323,7 +4385,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-60",
@@ -5104,7 +5166,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:257821430025",
@@ -6816,7 +6879,7 @@
         "prior_id": null,
         "reasons": []
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:940001625076",
@@ -8507,7 +8570,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-09-26",
@@ -8916,7 +8979,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-09-26",
@@ -9391,7 +9454,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "history": [
         {
           "date": "2026-09-26",
