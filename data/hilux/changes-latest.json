@@ -1,25 +1,40 @@
 {
-  "date": "2026-12-25",
-  "new": [
-    "trovit:istex16P1q"
+  "date": "2026-12-26",
+  "new": [],
+  "price_changed": [
+    {
+      "id": "bringatrailer:1981-toyota-pickup-39",
+      "old_gbp": 13183.67,
+      "new_gbp": 14598.83,
+      "pct": 10.7
+    }
   ],
-  "price_changed": [],
   "status_changed": [
     {
-      "id": "trovit:1J1KJ1N161f51Y",
+      "id": "trovit:1B1rrj1512w1L",
+      "old_status": "withdrawn",
+      "new_status": "active"
+    },
+    {
+      "id": "ebay:128258778675",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "ebay:257900162257",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "trovit:v8o1Ck1Fg1L",
+      "old_status": "active",
+      "new_status": "withdrawn"
+    },
+    {
+      "id": "barnfinds:rare-mojave-edition-1983-toyota-pickup",
       "old_status": "active",
       "new_status": "withdrawn"
     }
   ],
-  "possible_relists": [
-    {
-      "id": "trovit:istex16P1q",
-      "prior_id": "trovit:1w151Y1ruP1F11",
-      "reasons": [
-        "title similarity 1.00",
-        "same country (US)",
-        "price within 0%"
-      ]
-    }
-  ]
+  "possible_relists": []
 }

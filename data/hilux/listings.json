@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "listings": [
     {
       "id": "trovit:istex16P1q",
@@ -58,7 +58,8 @@
           "same country (US)",
           "price within 0%"
         ]
-      }
+      },
+      "missed_runs": 1
     },
     {
       "id": "ebay:257912005351",
@@ -95,7 +96,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-24",
@@ -154,7 +155,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-24",
@@ -274,7 +275,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/1~QAAeSwykppsFuL/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-23",
       "history": [
@@ -288,6 +289,10 @@
             "fx_rate": 1.2796,
             "fx_date": "2026-12-18"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -298,8 +303,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "bringatrailer:1981-toyota-pickup-39",
@@ -325,18 +329,18 @@
         "target_reasons": []
       },
       "price": {
-        "amount": 16825.0,
+        "amount": 18650.0,
         "currency": "USD",
-        "gbp": 13183.67,
-        "fx_rate": 1.2762,
-        "fx_date": "2026-12-23"
+        "gbp": 14598.83,
+        "fx_rate": 1.2775,
+        "fx_date": "2026-12-24"
       },
       "images": [
         "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_2259-scaled-copy-2026-12-16-bwf-3f9d95454c4d13594bf4ed6996d1ac45.jpg?w=470&h=318&crop=1"
       ],
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-19",
@@ -369,6 +373,17 @@
             "gbp": 13183.67,
             "fx_rate": 1.2762,
             "fx_date": "2026-12-23"
+          }
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active",
+          "price": {
+            "amount": 18650.0,
+            "currency": "USD",
+            "gbp": 14598.83,
+            "fx_rate": 1.2775,
+            "fx_date": "2026-12-24"
           }
         }
       ],
@@ -414,7 +429,7 @@
       "images": [
         "https://i.ebayimg.com/images/g/BOQAAeSwIvJqfAz8/s-l225.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-23",
       "history": [
@@ -428,6 +443,10 @@
             "fx_rate": 1.2825,
             "fx_date": "2026-12-15"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -438,8 +457,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-64",
@@ -476,7 +494,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-15",
@@ -611,7 +629,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -725,7 +743,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -846,7 +864,7 @@
       ],
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-14",
@@ -1481,7 +1499,7 @@
       ],
       "status": "sold",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-12-05",
@@ -2238,7 +2256,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-11-28",
@@ -2637,7 +2655,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-11-24",
@@ -3962,7 +3980,7 @@
       ],
       "status": "active",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-11-09",
@@ -4345,7 +4363,7 @@
       "images": [
         "https://img-us-2.trovit.com/v8o1Ck1Fg1L/v8o1Ck1Fg1L.1_10.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-11-04",
       "last_seen": "2026-12-23",
       "history": [
@@ -4374,6 +4392,10 @@
             "fx_rate": 1.2786,
             "fx_date": "2026-12-22"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "status": "withdrawn"
         }
       ],
       "relist": {
@@ -4384,8 +4406,7 @@
           "same country (US)",
           "price within 0%"
         ]
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "bringatrailer:1982-toyota-pickup-60",
@@ -5167,7 +5188,7 @@
           "price within 0%"
         ]
       },
-      "missed_runs": 1
+      "missed_runs": 2
     },
     {
       "id": "ebay:257821430025",
@@ -5631,9 +5652,9 @@
       "images": [
         "https://img-us-2.trovit.com/1B1rrj1512w1L/1B1rrj1512w1L.1_10.jpg"
       ],
-      "status": "withdrawn",
+      "status": "active",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-10-24",
@@ -5664,6 +5685,17 @@
         {
           "date": "2026-11-10",
           "status": "withdrawn"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active",
+          "price": {
+            "amount": 22141.0,
+            "currency": "USD",
+            "gbp": 17331.51,
+            "fx_rate": 1.2775,
+            "fx_date": "2026-12-24"
+          }
         }
       ],
       "relist": {
@@ -6858,7 +6890,7 @@
       "images": [
         "https://barnfinds.com/wp-content/uploads/2026/10/Toyota-Mojave-Pickup-front-e1791664788269-630x390.jpg"
       ],
-      "status": "active",
+      "status": "withdrawn",
       "first_seen": "2026-10-11",
       "last_seen": "2026-12-23",
       "history": [
@@ -6872,14 +6904,17 @@
             "fx_rate": 1.322,
             "fx_date": "2026-10-09"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "status": "withdrawn"
         }
       ],
       "relist": {
         "possible": false,
         "prior_id": null,
         "reasons": []
-      },
-      "missed_runs": 2
+      }
     },
     {
       "id": "ebay:940001625076",
@@ -8570,7 +8605,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-09-26",
@@ -8979,7 +9014,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-09-26",
@@ -9454,7 +9489,7 @@
       ],
       "status": "active",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "history": [
         {
           "date": "2026-09-26",
